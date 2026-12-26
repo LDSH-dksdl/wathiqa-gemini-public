@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>مكتبة المصادر التفاعلية — نموذج تأهيل تجريبي</title>
+  <meta
+    name="description"
+    content="نموذج عربي تفاعلي مصغّر ببيانات اصطناعية يضم قسمين وست بطاقات مصادر وثلاث فئات مع حفظ وضع القراءة والعودة الدقيقة للفقرة الأصلية."
+  />
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#reader-content">الانتقال إلى النص</a>
+
+  <header class="masthead">
+    <div class="masthead__inner">
+      <div class="masthead__brand">
+        <p class="eyebrow">نموذج توثيقي تجريبي · بيانات اصطناعية بالكامل</p>
+        <h1 class="masthead__title">أنماط إدارة المياه والزراعة المستدامة</h1>
+        <p class="masthead__subtitle">
+          وثيقة مصغّرة من قسمين مرتبطة بست بطاقات مصادر ضمن ثلاث فئات — اضغط أي رمز مرجعي لفتح بطاقته مع حفظ موضعك.
+        </p>
+      </div>
+
+      <nav class="mode-bar" aria-label="وضع القراءة">
+        <div class="mode-group" id="mode-controls" role="group" aria-label="اختر نطاق القراءة"></div>
+        <button
+          id="mobile-library-toggle"
+          class="library-trigger"
+          type="button"
+          aria-controls="source-drawer"
+          aria-expanded="false"
+        >
+          <span>المصادر</span>
+          <span class="library-trigger__count" id="mobile-library-count">6</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <section
+      id="reader-content"
+      class="reader-pane"
+      aria-label="نص الوثيقة"
+      tabindex="-1"
+    >
+      <div class="status-region" aria-live="polite" aria-atomic="true">
+        <div id="status-banner" class="status-banner" hidden>
+          <p id="status-text" class="status-banner__text"></p>
+          <button id="status-dismiss" class="status-banner__close" type="button" aria-label="إغلاق التنبيه">
+            إغلاق
+          </button>
+        </div>
+      </div>
+
+      <div class="reader-meta">
+        <span id="reading-mode-label" class="reader-meta__label">وضع القراءة: الوثيقة كاملة</span>
+        <span class="reader-meta__stats" id="reading-stats"></span>
+      </div>
+      <div id="sections-container" class="sections-container"></div>
+    </section>
+
+    <div id="drawer-backdrop" class="drawer-backdrop" hidden></div>
+
+    <aside
+      id="source-drawer"
+      class="library-pane"
+      aria-label="مكتبة المصادر"
+      data-open="false"
+    >
+      <div class="library-header">
+        <div class="library-header__row">
+          <div>
+            <h2 class="library-title">مكتبة المصادر</h2>
+            <p id="library-summary" class="library-summary">6 من 6 مصادر معروضة ضمن 3 فئات</p>
+          </div>
+          <button
+            id="drawer-close"
+            class="drawer-close"
+            type="button"
+            aria-label="إغلاق مكتبة المصادر والعودة للنص"
+          >
+            إغلاق
+          </button>
+        </div>
+
+        <div class="search-field">
+          <label class="visually-hidden" for="source-search">ابحث في المصادر</label>
+          <input
+            id="source-search"
+            class="search-input"
+            type="search"
+            placeholder="تصفية بالعنوان أو المؤلف أو الرمز…"
+            autocomplete="off"
+          />
+        </div>
+
+        <div
+          id="category-controls"
+          class="category-bar"
+          role="group"
+          aria-label="تصفية المصادر حسب الفئة"
+        ></div>
+      </div>
+
+      <div id="sources-container" class="sources-list"></div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p>
+        جميع الأسماء والعناوين والمراجع في هذا النموذج (<code>SYNTH-REF-*</code>) بيانات اصطناعية أنشئت لأغراض الاختبار الهندسي فقط.
+      </p>
+      <p class="site-footer__keys">
+        اختصار: اضغط <kbd>Escape</kbd> لإغلاق لوحة المصادر أو إنهاء الإبراز.
+      </p>
+    </div>
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
