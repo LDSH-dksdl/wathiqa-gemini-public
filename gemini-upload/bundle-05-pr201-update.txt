@@ -1,0 +1,1031 @@
+# تحديث نصي للوثيقة الجامعة — للمقارنة بعد PR201
+المصدر العام الحصري: https://github.com/LDSH-dksdl/wathiqa
+الأساس المقروء سابقًا: d2b0a54d4126aab60371d634655a3b99e7980e9e
+النسخة المستهدفة: 4a7fc540b080e4e3208cd4990c449e89741cc023
+المقارنة الرسمية: https://github.com/LDSH-dksdl/wathiqa/compare/d2b0a54d4126aab60371d634655a3b99e7980e9e...4a7fc540b080e4e3208cd4990c449e89741cc023
+
+هذه حزمة نقل للنصوص المنشورة وليست تقييمًا أو شهادة تشغيل. تتضمن النص المقروء المستخلص آليًا من صفحة تدريب القرار المؤسسي مع شيفرتها الكاملة، والمدخل المحدث كاملًا، والفروق الأصلية للملفين المعدلين. لم تتغير الصفحة الرئيسية index.html أو بيانات المرصد أو ملفات المحركات بين الرأسين. قائمة الفرق الكاملة:
+modified: national-readiness/index.html | +16/-6 | Git blob c066a4a281443b7c7892f2b59b153583e9e2f432
+added: national-readiness/institutional.html | +648/-0 | Git blob 08253372251696fc8856249bf9b7094d3323da03
+modified: references/guide.js | +28/-4 | Git blob ba2fd9d489285727589fbbfb8bd3b260fe7d1ac1
+
+النص المستخلص لا يمثل تنفيذ JavaScript أو معاينة المتصفح؛ الشيفرة الكاملة تتيح فحص منطق المخرجات الديناميكية. لا تفترض نجاح التشغيل من قراءة النص وحدها. استعمل الحزم الأربع السابقة لبقية الأصول التي لم تتغير.
+
+===== 1. النص المقروء المستخلص آليًا من national-readiness/institutional.html =====
+العودة إلى الجاهزية الوطنية
+تدريب القرار المؤسسي
+اختر قرارًا وغيّر أحد شروطه. تعرض التمارين نتيجة مكتبية على أمثلة افتراضية. يحتاج التنفيذ إلى صاحب ولاية وشريك وبيانات مستقلة.
+1. التخطيط
+2. مراجعة الاستثمار
+3. تكامل المؤسسات
+4. التطوير الإداري
+5. تأهيل القيادات
+6. التعلم المؤسسي
+مدقّق عدالة المواعيد والاستحقاق الزمني (Backward Lead-Time)
+فرصة التخطيط الثاني: هل تقتل المواعيد النهائية الفرصة عمدًا أو سهوًا وتُبقيها للمُطّلعين فقط؟
+المهلة الإجمالية للتقديم (يومًا):
+يوم صدور الإيضاح / القيد الرسمي:
+زمن التجهيز التعددي للوافد الجديد (أيام):
+خط حماية الأساس للخدمات القائمة (أيام):
+تحقق من صلاحية المهلة
+بوابة الخروج المبكر ومنع التضخم البيروقراطي
+يمنع فرض حزمة الحركات الكاملة عندما تكفي قاعدة قائمة أو جهة واحدة دون تعارض حقوقي.
+تستطيع جهة واحدة المعالجة دون نقل صلاحيات
+القاعدة الإجرائية القائمة تكفي لوحدها
+يوجد عنق زجاجة مشترك متعدد الجهات
+يوجد عائق حقوقي أو تشريعي يمس الأفراد
+تقييم مسار المعالجة الكافي
+منافسة الإنفاق الرأسمالي الجديد (Avoided-CAPEX Gate)
+تحويل القدرة الصالحة للاستخدام في معهد/مرفق قائم إلى منافس مباشر لأي طلب بناء جديد.
+الإنفاق الرأسمالي المطلوب (USD):
+تشغيل الأصل الجديد سنويًا (USD):
+التكلفة المتكاملة لاستعمال القائم على 3 سنوات (USD):
+صلاحية وإشراف وأمان القائم مستوفاة؟
+نعم — مستوفاة دون إزاحة للمستفيدين
+لا — ناقصة أو تزيح خدمة محمية
+في هذا التمرين سند لكل بند صفري في الشراء أو التشغيل أو المشاركة
+مقارنة البديل خلال 3 سنوات
+حساسية الكلفة في المثال الافتراضي C06
+أصل البيانات غير منشور. تتغير النتائج بتغير فرضية تجنب الكلفة، ويحتاج أي تقدير فعلي إلى بيانات مستقلة.
+| السيناريو | | المنفعة الاجتماعية 3س ($) | | العائد النقدي (%) | | نسبة SROI | | صافي NPV ($) | | الاسترداد (شهر) |
+حاجز ولاية الأمانة العامة عند التداخل (Secretariat Mandate Gate)
+الأمانة تنسّق ولا تحل محل الجهات المختصة ولا تغيّر مراكز قانونية عند التعارض.
+نوع التعارض بين الجهتين:
+تداخل مواعيد تشغيلية/لوجستية
+تعارض اختصاص أو صلاحية قانونية
+خلاف رسوم مالية أو تعاقد
+يوجد صك تفويض رسمي أو قرار أعلى
+توافقت الجهتان طوعًا على الجدولة
+فحص حد الولاية
+الجسر المهني P2: المواءمة مع BPMN 2.0 / DMN 1.3 / EIF
+الأدوار والأسماء في هذا الجسر مرشحات للمراجعة. تعيين صاحب الولاية يحتاج سندًا نافذًا يراجعه المختص.
+30 حركة متحققة من moves.csv (21 حركة دور د + 9 حركات ربط). يبين العمود الأخير ما يفقده أو يحذّر منه التمثيل الحرفي.
+بحث في الحركات أو المعايير:
+| الحركة | | العنوان | | القالب المرجعي الدولي | | المالك المؤسسي المرشّح | | ما الذي يحفظه؟ | | حدود القالب وما قد يُفقد |
+بوابة المشروعية القانونية (P1 Legal Stop-Rule)
+الأسماء والأرقام في الإحالات الخمس والعشرين مفاتيح للمراجعة. يتوقف القرار حتى يتحقق المختص من النص النافذ وانطباقه على الولاية.
+هذه قائمة إحالات تدريبية. لا تثبت صلاحية النص للتطبيق على واقعة.
+اختبر الاستناد إلى نص سوري:
+ذُكر طريق الاعتراض ومدته في المثال
+الأتمتة الكاملة لحفظ البيانات والانتفاع بالمساعد الذكي دون إقرار بشري
+شغّل بوابة P1 القانونية
+فرز أعطال التنفيذ («صفر بادئ 012 -> 12») ومنع هدر التدريب
+تصنيف السبب الجذري التقني/الإجرائي قبل صرف ميزانية تدريب نمطية غير مجدية.
+وصف العطل أو المؤشر:
+ضياع الصفر البادئ عند التصدير بين الجداول (012 -> 12)
+نقص وضوح حقل في الاستمارة وتكرار الأخطاء
+ثغرة مهارية حقيقية في تطبيق الفحص العملي
+الإدارة تطلب «دورة تدريبية عامة للموظفين»
+تحليل السبب الجذري
+مختبر تأهيل القيادات العامة — تمرين تحديث الخدمة
+تدريب عملي لصناع القرار على كشف الفخاخ الإدارية، قاعدة التوقف، وحدود الجاهزية التصميمية مقابل الميدانية.
+اختر الحالة الدراسية:
+شخصت الفخ الإداري الخفي أو الوفر الوهمي
+اخترت أبسط حل تشغيلي كافٍ قبل التوسع الإجرائي
+امتنعت عن إنفاق رأسمالي سابق لأوانه أو اعتماد آلي بلا مراجعة
+صغت قاعدة توقف وحدود جاهزية تمنع الادعاء الميداني
+راجع عناصر إجابتك
+مقياس النضج الخماسي للذاكرة التنظيمية (مع قاعدة سحب الإذن)
+المستويات 1 -> 5 متسلسلة؛ سحب الإذن أو الترخيص يُفعل قاعدة التوقف التتابعي (الربط مع renewal.py ).
+1. استلام المعرفة الموثقة بمصدرها وحدودها
+2. استعمالها بنجاح في مهمة عمل جديدة
+3. تكييف الإجراء وتوثيق متى يُمتنع بمثال مضاد
+4. تجديد المعرفة بإنتاج سؤال أو إصلاح مُثبت
+5. توريث القدرة (اختبار خلف مستقل دون المؤلف)
+سحب الإذن أو انتهاء الترخيص للأصل
+حساب درجة النضج
+بنك المعرفة من الرفض وحاجز الخصوصية
+اختر مثالًا اصطناعيًا. لا تُدخل بيانات أشخاص أو جهات. المطابقة هنا لا تفحص نصوصًا حرة ولا تخفي الهوية.
+سبب الرفض التدريبي
+لم تُفحص عينة بعد
+نشر تعديل بعد آخر مهلة معملية
+إغلاق عملي للمهلة في قطاع ثانٍ
+يحتوي النص على اسم شخص أو رقم هاتف أو هوية وطنية
+افحص المثال وسجّل رمزه
+تعمل هذه المنصة كليًا دون شبكة (Zero External Calls)، وتخضع جميع مخرجاتها لحدود الطبقة الثانية (جاهزية تشغيلية مخبرية ببيانات اصطناعية) مع حفظ حقوق التقييم المستقل والقرار الرسمي للمؤلف وحكم الجهات المالكة.
+
+===== 2. الأصل الكامل national-readiness/institutional.html =====
+Git blob: 08253372251696fc8856249bf9b7094d3323da03
+https://github.com/LDSH-dksdl/wathiqa/blob/4a7fc540b080e4e3208cd4990c449e89741cc023/national-readiness/institutional.html
+BEGIN SOURCE
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تدريب القرار المؤسسي | الوثيقة الجامعة</title>
+<style>
+:root {
+  --bg: #f6f4ee;
+  --surface: #ffffff;
+  --surface-alt: #f0ece1;
+  --ink: #1b2422;
+  --muted: #52615e;
+  --accent: #0f5c54;
+  --accent-strong: #0a423c;
+  --accent-soft: #e3f0ee;
+  --navy: #1d3557;
+  --amber: #92400e;
+  --amber-bg: #fef3c7;
+  --red: #991b1b;
+  --red-bg: #fee2e2;
+  --green: #065f46;
+  --green-bg: #d1fae5;
+  --border: #d8d1c2;
+  --radius: 10px;
+  --shadow: 0 2px 8px rgba(27, 36, 34, 0.06);
+  --font: 'Cairo', 'Tajawal', 'Noto Sans Arabic', 'Segoe UI', Tahoma, system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0;
+  background: var(--bg); color: var(--ink);
+  font-family: var(--font); line-height: 1.65;
+  font-size: 16px;
+}
+.wrap {
+  max-inline-size: 1200px;
+  margin-inline: auto;
+  padding-inline: 1rem;
+  padding-block: 1rem 2.5rem;
+}
+.hero {
+  background: linear-gradient(135deg, var(--accent-strong), var(--navy));
+  color: #fff;
+  padding: 1.35rem 1.5rem;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  margin-block-end: 1rem;
+}
+.hero h1 { margin: 0 0 .35rem; font-size: clamp(1.25rem, 2.5vw, 1.75rem); line-height: 1.3; }
+.hero p { margin: 0; opacity: .94; font-size: .95rem; max-inline-size: 75ch; }
+.tiers-bar {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: .75rem;
+  margin-block-end: 1.15rem;
+}
+.tier-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-inline-start: 5px solid var(--accent);
+  border-radius: var(--radius);
+  padding: .75rem 1rem;
+  box-shadow: var(--shadow);
+}
+.tier-card.warn { border-inline-start-color: var(--amber); background: #fffdf7; }
+.tier-card.stop { border-inline-start-color: var(--red); background: #fffafa; }
+.tier-tag {
+  display: inline-block; font-size: .78rem; font-weight: 700;
+  padding: .1rem .55rem; border-radius: 999px; margin-block-end: .25rem;
+  background: var(--accent-soft); color: var(--accent-strong);
+}
+.tier-card.warn .tier-tag { background: var(--amber-bg); color: var(--amber); }
+.tier-card.stop .tier-tag { background: var(--red-bg); color: var(--red); }
+.tier-card h2 { margin: .15rem 0; font-size: 1rem; }
+.tier-card p { margin: 0; font-size: .86rem; color: var(--muted); }
+
+.tablist {
+  display: flex; flex-wrap: wrap; gap: .45rem;
+  background: var(--surface); padding: .5rem;
+  border: 1px solid var(--border); border-radius: var(--radius);
+  margin-block-end: 1rem;
+}
+.tab-btn {
+  font-family: inherit; font-size: .92rem; font-weight: 600;
+  background: transparent; color: var(--ink);
+  border: 1px solid transparent; border-radius: 7px;
+  padding: .5rem .85rem; cursor: pointer;
+  transition: background .15s ease, border-color .15s ease;
+}
+.tab-btn:hover { background: var(--surface-alt); }
+.tab-btn[aria-selected="true"] {
+  background: var(--accent); color: #fff; border-color: var(--accent-strong);
+}
+.tab-btn:focus-visible, input:focus-visible, select:focus-visible, button:focus-visible, summary:focus-visible {
+  outline: 3px solid #f59e0b; outline-offset: 2px;
+}
+
+.panel { display: none; }
+.panel[data-active="true"] { display: block; }
+
+.grid-2 {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 1rem; align-items: start;
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.1rem 1.2rem;
+  box-shadow: var(--shadow);
+  margin-block-end: 1rem;
+}
+.card h3 { margin: 0 0 .55rem; font-size: 1.08rem; color: var(--accent-strong); }
+.subnote { font-size: .86rem; color: var(--muted); margin: 0 0 .75rem; }
+
+.field-row {
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: .45rem .65rem;
+  align-items: center; margin-block-end: .6rem; font-size: .92rem;
+}
+label { font-weight: 600; }
+input[type="number"], input[type="text"], select {
+  font-family: inherit; font-size: .92rem;
+  padding: .42rem .6rem; border: 1px solid #bfb6a3;
+  border-radius: 6px; background: #fff; color: var(--ink);
+  min-inline-size: 110px; max-inline-size: 100%; flex: 1 1 180px;
+}
+.btn {
+  font-family: inherit; font-size: .92rem; font-weight: 700;
+  background: var(--accent); color: #fff; border: none;
+  border-radius: 7px; padding: .52rem 1rem; cursor: pointer;
+}
+.btn:hover { background: var(--accent-strong); }
+
+.result-box {
+  margin-block-start: .85rem; padding: .85rem 1rem;
+  border-radius: 8px; border: 1px solid var(--border);
+  background: var(--surface-alt); font-size: .91rem;
+}
+.result-box.ok { background: var(--green-bg); border-color: #6ee7b7; color: #064e3b; }
+.result-box.warn { background: var(--amber-bg); border-color: #fcd34d; color: #78350f; }
+.result-box.stop { background: var(--red-bg); border-color: #fca5a5; color: #7f1d1d; }
+
+.badge {
+  display: inline-block; font-size: .78rem; font-weight: 700;
+  padding: .12rem .5rem; border-radius: 999px;
+  background: var(--surface-alt); color: var(--ink);
+}
+.badge.ok { background: var(--green-bg); color: var(--green); }
+.badge.warn { background: var(--amber-bg); color: var(--amber); }
+.badge.stop { background: var(--red-bg); color: var(--red); }
+
+.table-wrap {
+  overflow-x: auto; max-inline-size: 100%;
+  border: 1px solid var(--border); border-radius: 8px; background: #fff;
+}
+table {
+  width: 100%; border-collapse: collapse; font-size: .88rem;
+  font-variant-numeric: tabular-nums;
+}
+th, td {
+  padding: .55rem .65rem; border-block-end: 1px solid var(--border);
+  text-align: start; vertical-align: top;
+}
+th { background: var(--surface-alt); font-weight: 700; position: sticky; inset-block-start: 0; }
+.num { font-variant-numeric: tabular-nums; direction: ltr; text-align: end; unicode-bidi: embed; }
+.checks-list { display: grid; gap: .45rem; margin-block: .6rem; }
+.checks-list label {
+  display: flex; gap: .5rem; align-items: flex-start; font-weight: 500;
+  background: var(--surface-alt); padding: .48rem .65rem; border-radius: 7px; cursor: pointer;
+}
+.kpi-strip {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+  gap: .6rem; margin-block-end: .9rem;
+}
+.kpi {
+  background: var(--surface-alt); border: 1px solid var(--border);
+  border-radius: 8px; padding: .55rem .75rem;
+}
+.kpi strong { display: block; font-size: 1.25rem; font-variant-numeric: tabular-nums; color: var(--accent-strong); }
+.kpi span { font-size: .8rem; color: var(--muted); }
+footer {
+  margin-block-start: 1.5rem; padding-block-start: 1rem;
+  border-block-start: 1px solid var(--border); font-size: .85rem; color: var(--muted);
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero"><a style="color:inherit" href="index.html#use">العودة إلى الجاهزية الوطنية</a><h1>تدريب القرار المؤسسي</h1><p>اختر قرارًا وغيّر أحد شروطه. تعرض التمارين نتيجة مكتبية على أمثلة افتراضية. يحتاج التنفيذ إلى صاحب ولاية وشريك وبيانات مستقلة.</p></header><nav aria-label="القدرات الست">
+    <div class="tablist" role="tablist">
+      <button type="button" class="tab-btn" role="tab" id="t-plan" aria-selected="true" aria-controls="p-plan">1. التخطيط</button>
+      <button type="button" class="tab-btn" role="tab" id="t-inv" aria-selected="false" aria-controls="p-inv">2. مراجعة الاستثمار</button>
+      <button type="button" class="tab-btn" role="tab" id="t-int" aria-selected="false" aria-controls="p-int">3. تكامل المؤسسات</button>
+      <button type="button" class="tab-btn" role="tab" id="t-adm" aria-selected="false" aria-controls="p-adm">4. التطوير الإداري</button>
+      <button type="button" class="tab-btn" role="tab" id="t-lead" aria-selected="false" aria-controls="p-lead">5. تأهيل القيادات</button>
+      <button type="button" class="tab-btn" role="tab" id="t-lrn" aria-selected="false" aria-controls="p-lrn">6. التعلم المؤسسي</button>
+    </div>
+  </nav>
+
+  <main>
+    <section id="p-plan" class="panel" role="tabpanel" aria-labelledby="t-plan" data-active="true">
+      <div class="grid-2">
+        <article class="card">
+          <h3>مدقّق عدالة المواعيد والاستحقاق الزمني (Backward Lead-Time)</h3>
+          <p class="subnote">فرصة التخطيط الثاني: هل تقتل المواعيد النهائية الفرصة عمدًا أو سهوًا وتُبقيها للمُطّلعين فقط؟</p>
+          <div class="field-row"><label for="pl-dl">المهلة الإجمالية للتقديم (يومًا):</label><input id="pl-dl" type="number" min="1" max="365" value="14"></div>
+          <div class="field-row"><label for="pl-cl">يوم صدور الإيضاح / القيد الرسمي:</label><input id="pl-cl" type="number" min="0" max="365" value="10"></div>
+          <div class="field-row"><label for="pl-ld">زمن التجهيز التعددي للوافد الجديد (أيام):</label><input id="pl-ld" type="number" min="1" max="120" value="11"></div>
+          <div class="field-row"><label for="pl-pr">خط حماية الأساس للخدمات القائمة (أيام):</label><input id="pl-pr" type="number" min="0" max="60" value="3"></div>
+          <button type="button" class="btn" id="btn-plan-dl">تحقق من صلاحية المهلة</button>
+          <div id="out-plan-dl" class="result-box" aria-live="polite"></div>
+        </article>
+
+        <article class="card">
+          <h3>بوابة الخروج المبكر ومنع التضخم البيروقراطي</h3>
+          <p class="subnote">يمنع فرض حزمة الحركات الكاملة عندما تكفي قاعدة قائمة أو جهة واحدة دون تعارض حقوقي.</p>
+          <div class="checks-list">
+            <label><input type="checkbox" id="ee-single" checked> تستطيع جهة واحدة المعالجة دون نقل صلاحيات</label>
+            <label><input type="checkbox" id="ee-rule" checked> القاعدة الإجرائية القائمة تكفي لوحدها</label>
+            <label><input type="checkbox" id="ee-bottle"> يوجد عنق زجاجة مشترك متعدد الجهات</label>
+            <label><input type="checkbox" id="ee-rights"> يوجد عائق حقوقي أو تشريعي يمس الأفراد</label>
+          </div>
+          <button type="button" class="btn" id="btn-plan-ee">تقييم مسار المعالجة الكافي</button>
+          <div id="out-plan-ee" class="result-box" aria-live="polite"></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="p-inv" class="panel" role="tabpanel" aria-labelledby="t-inv" data-active="false">
+      <div class="grid-2">
+        <article class="card">
+          <h3>منافسة الإنفاق الرأسمالي الجديد (Avoided-CAPEX Gate)</h3>
+          <p class="subnote">تحويل القدرة الصالحة للاستخدام في معهد/مرفق قائم إلى منافس مباشر لأي طلب بناء جديد.</p>
+          <div class="field-row"><label for="in-cap">الإنفاق الرأسمالي المطلوب (USD):</label><input id="in-cap" type="number" min="0" max="1000000000000" step="0.01" value="60000"></div>
+          <div class="field-row"><label for="in-opex">تشغيل الأصل الجديد سنويًا (USD):</label><input id="in-opex" type="number" min="0" max="1000000000000" step="0.01" value="5000"></div>
+          <div class="field-row"><label for="in-ext">التكلفة المتكاملة لاستعمال القائم على 3 سنوات (USD):</label><input id="in-ext" type="number" min="0" max="1000000000000" step="0.01" value="18200"></div>
+          <div class="field-row"><label for="in-perm">صلاحية وإشراف وأمان القائم مستوفاة؟</label>
+            <select id="in-perm"><option value="1">نعم — مستوفاة دون إزاحة للمستفيدين</option><option value="0">لا — ناقصة أو تزيح خدمة محمية</option></select>
+          </div>
+          <label><input type="checkbox" id="in-zero"> في هذا التمرين سند لكل بند صفري في الشراء أو التشغيل أو المشاركة</label>
+          <button type="button" class="btn" id="btn-inv-cap">مقارنة البديل خلال 3 سنوات</button>
+          <div id="out-inv-cap" class="result-box" aria-live="polite"></div>
+        </article>
+
+        <article class="card">
+          <h3>حساسية الكلفة في المثال الافتراضي C06</h3>
+          <p>أصل البيانات غير منشور. تتغير النتائج بتغير فرضية تجنب الكلفة، ويحتاج أي تقدير فعلي إلى بيانات مستقلة.</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>السيناريو</th><th class="num">المنفعة الاجتماعية 3س ($)</th><th class="num">العائد النقدي (%)</th><th class="num">نسبة SROI</th><th class="num">صافي NPV ($)</th><th class="num">الاسترداد (شهر)</th></tr></thead>
+              <tbody id="tb-c06"></tbody>
+            </table>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="p-int" class="panel" role="tabpanel" aria-labelledby="t-int" data-active="false">
+      <div class="grid-2">
+        <article class="card">
+          <h3>حاجز ولاية الأمانة العامة عند التداخل (Secretariat Mandate Gate)</h3>
+          <p class="subnote">الأمانة تنسّق ولا تحل محل الجهات المختصة ولا تغيّر مراكز قانونية عند التعارض.</p>
+          <div class="field-row"><label for="int-conf">نوع التعارض بين الجهتين:</label>
+            <select id="int-conf">
+              <option value="scheduling_overlap">تداخل مواعيد تشغيلية/لوجستية</option>
+              <option value="legal_jurisdiction">تعارض اختصاص أو صلاحية قانونية</option>
+              <option value="fee_dispute">خلاف رسوم مالية أو تعاقد</option>
+            </select>
+          </div>
+          <div class="checks-list">
+            <label><input type="checkbox" id="int-del"> يوجد صك تفويض رسمي أو قرار أعلى</label>
+            <label><input type="checkbox" id="int-agr"> توافقت الجهتان طوعًا على الجدولة</label>
+          </div>
+          <button type="button" class="btn" id="btn-int-gate">فحص حد الولاية</button>
+          <div id="out-int-gate" class="result-box" aria-live="polite"></div>
+        </article>
+
+        <article class="card">
+          <h3>الجسر المهني P2: المواءمة مع BPMN 2.0 / DMN 1.3 / EIF</h3>
+          <p>الأدوار والأسماء في هذا الجسر مرشحات للمراجعة. تعيين صاحب الولاية يحتاج سندًا نافذًا يراجعه المختص.</p>
+          <p class="subnote">30 حركة متحققة من <code>moves.csv</code> (21 حركة دور <code>د</code> + 9 حركات ربط). يبين العمود الأخير ما يفقده أو يحذّر منه التمثيل الحرفي.</p>
+          <div class="field-row"><label for="cw-filter">بحث في الحركات أو المعايير:</label><input id="cw-filter" type="text" placeholder="مثل: د2، BPMN، DMN، مرة واحدة..."></div>
+        </article>
+      </div>
+      <div class="card">
+        <div class="table-wrap" style="max-block-size: 360px;">
+          <table>
+            <thead><tr><th>الحركة</th><th>العنوان</th><th>القالب المرجعي الدولي</th><th>المالك المؤسسي المرشّح</th><th>ما الذي يحفظه؟</th><th>حدود القالب وما قد يُفقد</th></tr></thead>
+            <tbody id="tb-cw"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="p-adm" class="panel" role="tabpanel" aria-labelledby="t-adm" data-active="false">
+      <div class="grid-2">
+        <article class="card">
+          <h3>بوابة المشروعية القانونية (P1 Legal Stop-Rule)</h3>
+          <p>الأسماء والأرقام في الإحالات الخمس والعشرين مفاتيح للمراجعة. يتوقف القرار حتى يتحقق المختص من النص النافذ وانطباقه على الولاية.</p>
+          <p class="subnote">هذه قائمة إحالات تدريبية. لا تثبت صلاحية النص للتطبيق على واقعة.</p>
+          <div class="field-row"><label for="adm-law">اختبر الاستناد إلى نص سوري:</label><select id="adm-law"></select></div>
+          <div class="checks-list">
+            <label><input type="checkbox" id="adm-app" checked> ذُكر طريق الاعتراض ومدته في المثال</label>
+            <label><input type="checkbox" id="adm-auto"> الأتمتة الكاملة لحفظ البيانات والانتفاع بالمساعد الذكي دون إقرار بشري</label>
+          </div>
+          <button type="button" class="btn" id="btn-adm-p1">شغّل بوابة P1 القانونية</button>
+          <div id="out-adm-p1" class="result-box" aria-live="polite"></div>
+        </article>
+
+        <article class="card">
+          <h3>فرز أعطال التنفيذ («صفر بادئ 012 -> 12») ومنع هدر التدريب</h3>
+          <p class="subnote">تصنيف السبب الجذري التقني/الإجرائي قبل صرف ميزانية تدريب نمطية غير مجدية.</p>
+          <div class="field-row"><label for="adm-root">وصف العطل أو المؤشر:</label>
+            <select id="adm-root">
+              <option value="data_transfer_loss">ضياع الصفر البادئ عند التصدير بين الجداول (012 -> 12)</option>
+              <option value="unclear_form">نقص وضوح حقل في الاستمارة وتكرار الأخطاء</option>
+              <option value="skill_gap">ثغرة مهارية حقيقية في تطبيق الفحص العملي</option>
+            </select>
+          </div>
+          <div class="checks-list">
+            <label><input type="checkbox" id="adm-tr" checked> الإدارة تطلب «دورة تدريبية عامة للموظفين»</label>
+          </div>
+          <button type="button" class="btn" id="btn-adm-tri">تحليل السبب الجذري</button>
+          <div id="out-adm-tri" class="result-box" aria-live="polite"></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="p-lead" class="panel" role="tabpanel" aria-labelledby="t-lead" data-active="false">
+      <article class="card">
+        <h3>مختبر تأهيل القيادات العامة — تمرين تحديث الخدمة</h3>
+        <p class="subnote">تدريب عملي لصناع القرار على كشف الفخاخ الإدارية، قاعدة التوقف، وحدود الجاهزية التصميمية مقابل الميدانية.</p>
+        <div class="field-row"><label for="ld-scn">اختر الحالة الدراسية:</label><select id="ld-scn"></select></div>
+        <div id="ld-prompt" class="result-box"></div>
+        <div class="checks-list">
+          <label><input type="checkbox" id="ld-c1"> شخصت الفخ الإداري الخفي أو الوفر الوهمي</label>
+          <label><input type="checkbox" id="ld-c2"> اخترت أبسط حل تشغيلي كافٍ قبل التوسع الإجرائي</label>
+          <label><input type="checkbox" id="ld-c3"> امتنعت عن إنفاق رأسمالي سابق لأوانه أو اعتماد آلي بلا مراجعة</label>
+          <label><input type="checkbox" id="ld-c4"> صغت قاعدة توقف وحدود جاهزية تمنع الادعاء الميداني</label>
+        </div>
+        <button type="button" class="btn" id="btn-ld-eval">راجع عناصر إجابتك</button>
+        <div id="out-ld-eval" class="result-box" aria-live="polite"></div>
+      </article>
+    </section>
+
+    <section id="p-lrn" class="panel" role="tabpanel" aria-labelledby="t-lrn" data-active="false">
+      <div class="grid-2">
+        <article class="card">
+          <h3>مقياس النضج الخماسي للذاكرة التنظيمية (مع قاعدة سحب الإذن)</h3>
+          <p class="subnote">المستويات 1 -> 5 متسلسلة؛ سحب الإذن أو الترخيص يُفعل قاعدة التوقف التتابعي (الربط مع <code>renewal.py</code>).</p>
+          <div class="checks-list">
+            <label><input type="checkbox" id="ln-1" checked> 1. استلام المعرفة الموثقة بمصدرها وحدودها</label>
+            <label><input type="checkbox" id="ln-2" checked> 2. استعمالها بنجاح في مهمة عمل جديدة</label>
+            <label><input type="checkbox" id="ln-3" checked> 3. تكييف الإجراء وتوثيق متى يُمتنع بمثال مضاد</label>
+            <label><input type="checkbox" id="ln-4"> 4. تجديد المعرفة بإنتاج سؤال أو إصلاح مُثبت</label>
+            <label><input type="checkbox" id="ln-5"> 5. توريث القدرة (اختبار خلف مستقل دون المؤلف)</label>
+            <label style="border:1px solid #f59e0b; background:#fffbeb;"><input type="checkbox" id="ln-rev"> سحب الإذن أو انتهاء الترخيص للأصل</label>
+          </div>
+          <button type="button" class="btn" id="btn-ln-mat">حساب درجة النضج</button>
+          <div id="out-ln-mat" class="result-box" aria-live="polite"></div>
+        </article>
+
+        <article class="card">
+          <h3>بنك المعرفة من الرفض وحاجز الخصوصية</h3>
+          <p class="subnote">اختر مثالًا اصطناعيًا. لا تُدخل بيانات أشخاص أو جهات. المطابقة هنا لا تفحص نصوصًا حرة ولا تخفي الهوية.</p>
+          <div class="field-row"><label for="rk-txt">سبب الرفض التدريبي</label>
+            <select id="rk-txt">
+              <option value="">لم تُفحص عينة بعد</option>
+              <option value="3">نشر تعديل بعد آخر مهلة معملية</option>
+              <option value="4">إغلاق عملي للمهلة في قطاع ثانٍ</option>
+            </select>
+          </div>
+          <div class="checks-list">
+            <label><input type="checkbox" id="rk-pii"> يحتوي النص على اسم شخص أو رقم هاتف أو هوية وطنية</label>
+          </div>
+          <button type="button" class="btn" id="btn-rk-add">افحص المثال وسجّل رمزه</button>
+          <div id="out-rk" class="result-box" aria-live="polite"></div>
+        </article>
+      </div>
+    </section>
+
+    
+  </main>
+
+  <footer>
+    تعمل هذه المنصة كليًا دون شبكة (Zero External Calls)، وتخضع جميع مخرجاتها لحدود الطبقة الثانية (جاهزية تشغيلية مخبرية ببيانات اصطناعية) مع حفظ حقوق التقييم المستقل والقرار الرسمي للمؤلف وحكم الجهات المالكة.
+  </footer>
+</div>
+
+<script id="wb-data" type="application/json">{"legal_items":[{"id":"L01","instrument":"الإعلان الدستوري للجمهورية العربية السورية 2025","number_year":"إعلان دستوري 2025"},{"id":"L02","instrument":"قانون وزارة التنمية الإدارية","number_year":"القانون 28/2018"},{"id":"L03","instrument":"المرسوم التشريعي المعدّل لقانون الوزارة / نظامها الداخلي","number_year":"المرسوم التشريعي 2 (فهرس 2/2019)"},{"id":"L04","instrument":"قانون مجلس الدولة السوري","number_year":"القانون 32/2019"},{"id":"L05","instrument":"تعديل قانون مجلس الدولة","number_year":"المرسوم التشريعي 35/2023"},{"id":"L06","instrument":"قانون إلغاء النصوص الحاجبة للتقاضي وتحصين القرارات الإدارية","number_year":"القانون 4/2026"},{"id":"L07","instrument":"قانون العقوبات السوري العام (عرقلة تنفيذ الأحكام القضائية)","number_year":"المرسوم التشريعي 148/1949 المعدل بـ 1/2011"},{"id":"L08","instrument":"تشكيل لجنة تمديد الخدمة","number_year":"المرسوم 42/2025"},{"id":"L09","instrument":"تشكيل لجنة إقرار البنى التنظيمية","number_year":"المرسوم 43/2025"},{"id":"L10","instrument":"آلية شغل الوظائف القيادية — الإدارة الوسطى","number_year":"المرسوم 44/2025"},{"id":"L11","instrument":"آلية شغل الوظائف القيادية — الإدارة التنفيذية","number_year":"المرسوم 45/2025"},{"id":"L12","instrument":"اللجنة الدائمة لفرز وتوزيع خريجي المعهد الوطني للإدارة (إينا)","number_year":"المرسوم 46/2025"},{"id":"L13","instrument":"تحويل وإعادة هيكلة هيئة التخطيط والإحصاء","number_year":"المرسوم 18/2025 (+ 248/2026)"},{"id":"L14","instrument":"إحداث وزارة الطاقة","number_year":"المرسوم 150/2025"},{"id":"L15","instrument":"فصل الصناعة والتجارة الداخلية عن الاقتصاد","number_year":"المرسوم 189/2026 (وليس 189/2025)"},{"id":"L16","instrument":"تعيين وزير الاقتصاد والتجارة الخارجية ورئاسة هيئة الاستثمار","number_year":"المرسوم 203/2026 (+ 202/2026)"},{"id":"L17","instrument":"تعديل قانون الاستثمار 18/2021 والنافذة الواحدة","number_year":"المرسوم 114/2025 + التعليمات 1/2025"},{"id":"L18","instrument":"زيادة الأجور العامة 50% والحد الأدنى 12,560 ل.س.ج","number_year":"المرسوم 67/2026"},{"id":"L19","instrument":"الزيادات النوعية لثماني جهات عامة","number_year":"المرسوم 68/2026"},{"id":"L20","instrument":"إحداث إدارة مركزية لتنمية الثقافة المؤسسية بوزارة التنمية","number_year":"القرار الوزاري 498/2026"},{"id":"L21","instrument":"تحديد ساعات الدوام الرسمي (08:00-16:00)","number_year":"القرار 1616/2026 (الأمانة العامة للرئاسة)"},{"id":"L22","instrument":"بلاغ ضبط وترشيد الإنفاق العام","number_year":"البلاغ 41/15/ب/2026 (الأمانة العامة)"},{"id":"L23","instrument":"اللجنة الوطنية للاستيراد والتصدير والأمانة العامة","number_year":"المرسوم 263/2025 (+ 1124/2026 + م.ت 2023)"},{"id":"L24","instrument":"القوانين الأساسية القائمة: العاملون والعقود والعمل والإدارة المحلية","number_year":"ق 50/2004، ق 51/2004، ق 17/2010، م.ت 107/2011"},{"id":"L25","instrument":"مشروع قانون الخدمة المدنية الجديد","number_year":"قرار وزاري 302/2025 + مسودة القانون"}],"cw_items":[{"move_id":"ت7","capability":"يفهم","title_ar":"ما تقبله المرحلة التالية","bpmn_2_0_element":"UserTask / DecisionTask","dmn_1_3_decision":"جدول قواعد القبول المتكافئ (Equivalent Admission Eligibility)","eif_layer":"Semantic + Organizational","syrian_statutory_owner_candidate":"وزارة التنمية الإدارية (مركز القياس) + هيئة التخطيط + الجهة التعليمية","what_crosswalk_preserves":"تمثيل شروط القبول والتكافؤ","what_crosswalk_loses_or_warns":"يفقد حظر استخدام النتيجة كورقة شكلية وتباين المقام"},{"move_id":"د2","capability":"يفهم","title_ar":"صيغة نشر الفرص والخدمات","bpmn_2_0_element":"ServiceTask / DataObject","dmn_1_3_decision":"جدول توحيد الحقول الإلزامية للنشر (Common Service Schema)","eif_layer":"Semantic + Technical","syrian_statutory_owner_candidate":"مركز المعلومات / وزارة الاتصالات (ناقل البيانات) + ناشر الفرصة","what_crosswalk_preserves":"بنية نشر الفرص بـ JSON/API","what_crosswalk_loses_or_warns":"يفقد شرط منع توحيد الأنظمة المختلفة قسرًا"},{"move_id":"س1","capability":"يفهم","title_ar":"وصف المهنة بصيغة واحدة","bpmn_2_0_element":"DataObject / UserTask","dmn_1_3_decision":"قالب وصف مهني موحد (Single Occupation Descriptor)","eif_layer":"Semantic","syrian_statutory_owner_candidate":"وزارة الشؤون والعمل + التنمية الإدارية + غرف الصناعة","what_crosswalk_preserves":"توحيد بطاقة المهنة","what_crosswalk_loses_or_warns":"يفقد التزام تجربة الباحث على مهنة لم يرها من قبل"},{"move_id":"ج5","capability":"يفهم","title_ar":"الرأي المخالف قبل القرار","bpmn_2_0_element":"SubProcess / AnonymousInput","dmn_1_3_decision":"قواعد حماية المخالف قبل الحسم (Dissent Protection Rules)","eif_layer":"Legal + Organizational","syrian_statutory_owner_candidate":"إدارة الشؤون القانونية + لجان التطوير المؤسسي (ق28/2018)","what_crosswalk_preserves":"مسار توثيق الرأي المخالف","what_crosswalk_loses_or_warns":"يفقد حظر إكراه الفرد على كشف رأي حساس"},{"move_id":"ب2","capability":"يفهم","title_ar":"ملخص للمجتمع وصاحب القرار","bpmn_2_0_element":"ServiceTask / Document","dmn_1_3_decision":"قواعد تكييف الملخص لمتخذ القرار والجمهور","eif_layer":"Semantic","syrian_statutory_owner_candidate":"وحدة دعم القرار + مالك البحث","what_crosswalk_preserves":"ضبط صياغة الملخص من أصل علمي","what_crosswalk_loses_or_warns":"يفقد تدقيق الأمانة العلمية وضمان عدم حذف القيود"},{"move_id":"ب4","capability":"يفهم","title_ar":"من يترجم","bpmn_2_0_element":"ReviewTask + BoundaryError","dmn_1_3_decision":"بوابة مطابقة الأمانة العلمية والنقل (Translation Audit Gate)","eif_layer":"Organizational + Semantic","syrian_statutory_owner_candidate":"مراجع مستقل غير متصل بكاتب الملخص","what_crosswalk_preserves":"مراجعة جودة الترجمة المؤسسية","what_crosswalk_loses_or_warns":"يفقد اشتراط الاستقلال التنظيمي للمراجع وحقوق النشر"},{"move_id":"خ4","capability":"يختار","title_ar":"الجسور بين المسارات","bpmn_2_0_element":"SubProcess / BridgingGateway","dmn_1_3_decision":"قواعد معادلة الفصول والجسور (Credit Bridge Decision Table)","eif_layer":"Legal + Semantic","syrian_statutory_owner_candidate":"وزارتا التربية والتعليم العالي + التنمية الإدارية","what_crosswalk_preserves":"حساب المعادلة الأكاديمية والمهنية","what_crosswalk_loses_or_warns":"يفقد شرط بدء المشترك دون الوعد بقبول غير مقرر"},{"move_id":"خ6","capability":"يختار","title_ar":"ما يطلبه إعلان الوظيفة","bpmn_2_0_element":"UserTask / JobSchema","dmn_1_3_decision":"جدول تفكيك إعلان الوظيفة إلى مهام فعلية","eif_layer":"Semantic","syrian_statutory_owner_candidate":"إدارات الموارد البشرية بالجهات + التنمية الإدارية","what_crosswalk_preserves":"هيكل إعلان الوظيفة القياسي","what_crosswalk_loses_or_warns":"يفقد اشتراط مراعاة التراخيص المنظمة وتجاوز الشهادة الشكلية فقط"},{"move_id":"خ8","capability":"يختار","title_ar":"اتفاق على معنى وسائل الإثبات","bpmn_2_0_element":"ExclusiveGateway + MutualRecognition","dmn_1_3_decision":"قواعد الاعتراف المتبادل بالإثبات المكافئ (X-Road Trust Decision)","eif_layer":"Legal + Interoperability Agreement","syrian_statutory_owner_candidate":"لجنة إقرار البنى (م43/2025) + هيئة القياس/الاعتماد","what_crosswalk_preserves":"ربط الاعتراف بين جهتين","what_crosswalk_loses_or_warns":"يفقد اشتراط الموافقة المتبادلة والبدء في نطاق قابل للضبط"},{"move_id":"خ13","capability":"يختار","title_ar":"كيف أصل إليها","bpmn_2_0_element":"ServiceTask + TransportLookup","dmn_1_3_decision":"احتساب كلفة وزمن الوصول للمستفيد","eif_layer":"Technical + Semantic","syrian_statutory_owner_candidate":"الجهة الناشرة للفرصة + المحافظات","what_crosswalk_preserves":"حقل الكلفة الزمنية والمادية","what_crosswalk_loses_or_warns":"يفقد تحذير عدم ادعاء دقة مطلقة وتحديث الواقع المحلي"},{"move_id":"خ24","capability":"يختار","title_ar":"الكلفة الكاملة لمن يدخل","bpmn_2_0_element":"DecisionTable","dmn_1_3_decision":"جدول الكلفة الكاملة للداخل في المسار (Total Cost Table)","eif_layer":"Semantic","syrian_statutory_owner_candidate":"مقدم المسار + المالية","what_crosswalk_preserves":"حاسبة الكلفة الصريحة","what_crosswalk_loses_or_warns":"يفقد ضرورة فصل الافتراض عن التكلفة الواقعية المتغيرة"},{"move_id":"ف7","capability":"يفعل وينتج","title_ar":"وظائف بداية معلنة","bpmn_2_0_element":"UserTask / EntryRole","dmn_1_3_decision":"قواعد إعلان وظائف البداية بلا خبرة مسبقة","eif_layer":"Organizational","syrian_statutory_owner_candidate":"شؤون العاملين (ق50/2004 / مسودة 302/2025)","what_crosswalk_preserves":"شروط الاستقطاب الأولي","what_crosswalk_loses_or_warns":"يفقد التتبع بعد سنة لوجهة تطور المبتدئ"},{"move_id":"ف16","capability":"يفعل وينتج","title_ar":"حصر خطوات البدء","bpmn_2_0_element":"SubProcess / ProcessInventory","dmn_1_3_decision":"قائمة حصر خطوات البدء وحذف التكرار (ZGB Checklist)","eif_layer":"Legal + Organizational","syrian_statutory_owner_candidate":"إدارات تبسيط الإجراءات بوزارة التنمية + هيئة الاستثمار","what_crosswalk_preserves":"مخطط الخطوات والمستندات الحالية والمحذوفة","what_crosswalk_loses_or_warns":"يفقد مبدأ عدم تجاوز الصلاحية الأعلى وتسجيل المعلق لها"},{"move_id":"ف21","capability":"يفعل وينتج","title_ar":"جدول المشتريات المعلن","bpmn_2_0_element":"MessageStartEvent / OpenData","dmn_1_3_decision":"نشر جدول المشتريات المسبق (Open Contracting Feed)","eif_layer":"Technical + Legal","syrian_statutory_owner_candidate":"جهات الشراء العام وفق ق51/2004 + وزارة المالية","what_crosswalk_preserves":"بث المشتريات والمهل الزمنية","what_crosswalk_loses_or_warns":"يفقد العلاقة بوضوح المواصفات د2 ومسؤولية التحديث د3"},{"move_id":"ف25","capability":"يفعل وينتج","title_ar":"كل خدمة رقمية لها طريق بديل","bpmn_2_0_element":"InclusiveGateway (OfflineFallback)","dmn_1_3_decision":"قرار مسار بديل غير رقمي للخدمة (Fallback Channel Gateway)","eif_layer":"Organizational + Legal","syrian_statutory_owner_candidate":"مقدم الخدمة + المحافظة (م107/2011 مراكز المواطن)","what_crosswalk_preserves":"إلزام مسار موازٍ للقنوات الرقمية","what_crosswalk_loses_or_warns":"يفقد حظر إغلاق البديل قبل تحقق الوصول الفعلي وحماية البيانات"},{"move_id":"ف27","capability":"يفعل وينتج","title_ar":"هامش تصرف مكتوب","bpmn_2_0_element":"DecisionTable (DelegationMatrix)","dmn_1_3_decision":"مصفوفة التفويض وهامش التصرف المكتوب (Authority Matrix)","eif_layer":"Legal + Organizational","syrian_statutory_owner_candidate":"صاحب الصلاحية القانونية (ق28/2018 + ق4/2026)","what_crosswalk_preserves":"حدود التوقيع المفوّض ضمن المهلة","what_crosswalk_loses_or_warns":"يفقد اشتراط ألا يتجاوز التفويض حدود السلامة أو ولاية جهة أخرى"},{"move_id":"ف30","capability":"يفعل وينتج","title_ar":"ما ينقل بين الوحدات","bpmn_2_0_element":"SubProcess + CrossUnitLesson","dmn_1_3_decision":"سير عمل نقل الدروس الآمن بين الوحدات","eif_layer":"Organizational","syrian_statutory_owner_candidate":"إدارة الثقافة المؤسسية (م498/2026) + مدراء الوحدات","what_crosswalk_preserves":"آلية النشرة الإدارية وتكييفها","what_crosswalk_loses_or_warns":"يفقد فصل البيانات الحساسة وحظر التعميم الآلي قبل تجربة المستقبل"},{"move_id":"ش21","capability":"يشارك في صناعة واقعه","title_ar":"الشكوى تسجل مع سببها","bpmn_2_0_element":"MessageStartEvent (ComplaintIntake)","dmn_1_3_decision":"جدول ترميز الشكوى وربطها بالسبب القاعدي (Complaint Coding)","eif_layer":"Organizational + Semantic","syrian_statutory_owner_candidate":"مكاتب الشكاوى والرقابة الداخلية بوزارة التنمية","what_crosswalk_preserves":"نموذج استلام وترميز سبب الشكوى","what_crosswalk_loses_or_warns":"يفقد التمييز الدقيق في ش22 بين نقص المهارة وخلل القاعدة نفسها"},{"move_id":"ش24","capability":"يشارك في صناعة واقعه","title_ar":"تسجيل الخطأ ومشاركته دون عقاب","bpmn_2_0_element":"SubProcess (BlamelessLog)","dmn_1_3_decision":"قواعد حماية المبلغ حسن النية وتوثيق الخطأ","eif_layer":"Legal + Organizational","syrian_statutory_owner_candidate":"الرقابة الداخلية + الشؤون القانونية (منع الانتقام)","what_crosswalk_preserves":"مسار تسجيل الخطأ للتعلم","what_crosswalk_loses_or_warns":"يفقد شرط عدم الإعفاء من المسؤولية عند تعمد الضرر أو خرق الحد"},{"move_id":"ش25","capability":"يشارك في صناعة واقعه","title_ar":"نقل الدرس بين الوحدات","bpmn_2_0_element":"MessageIntermediateThrow + Review","dmn_1_3_decision":"آلية إرسال واستقبال درس مكيّف لوحدة أخرى","eif_layer":"Organizational","syrian_statutory_owner_candidate":"وحدة متلقية مستقلة + منسق المعرفة","what_crosswalk_preserves":"بلاغ نقل الدرس للوحدة الثانية","what_crosswalk_loses_or_warns":"يفقد شرط إثبات قدرة المتلقي على التطبيق والرفض عند تغير الشرط"},{"move_id":"ش30","capability":"يشارك في صناعة واقعه","title_ar":"ما الذي تغير بسببكم","bpmn_2_0_element":"EndEvent + FeedbackPublish","dmn_1_3_decision":"توثيق التغيير الفعلي وإرجاع الإجابة للجمهور","eif_layer":"Organizational + Semantic","syrian_statutory_owner_candidate":"الجهة المعنية بالإصلاح + مكاتب المتعاملين","what_crosswalk_preserves":"نشر ما تغير بسبب مشاركة الناس","what_crosswalk_loses_or_warns":"يفقد منع تجميل الأرقام أو قياس الأثر بعدد التفاعلات الشكلية"},{"move_id":"د3","capability":"يفهم","title_ar":"المسؤولية عن صحة المعلومة","bpmn_2_0_element":"UserTask / DataStewardship","dmn_1_3_decision":"مسؤولية مالك المعلومة عن صحة السجل وتحديثه","eif_layer":"Organizational + Technical","syrian_statutory_owner_candidate":"مالك البيانات الرسمي بالجهة القطاعية","what_crosswalk_preserves":"حقل تعيين المالك وتاريخ آخر تحديث","what_crosswalk_loses_or_warns":"يفقد حق المراجع في معرفة طريقة التصحيح وسرعتها"},{"move_id":"د4","capability":"يفهم","title_ar":"جهة المراجعة عند الاختلاف","bpmn_2_0_element":"BoundaryErrorEvent + Escalation","dmn_1_3_decision":"تصعيد تعارض المعلومة المنشورة مع الواقع التنفيذي","eif_layer":"Organizational","syrian_statutory_owner_candidate":"الجهة المستقبلة + المالك الأصلي للقاعدة","what_crosswalk_preserves":"مسار إغلاق الفارق بين المنشور والممارس","what_crosswalk_loses_or_warns":"يفقد فصل تصحيح المعلومة عن الطعن الإداري في القرار نفسه"},{"move_id":"د6","capability":"يفهم","title_ar":"التعارض بين جهتين","bpmn_2_0_element":"ExclusiveGateway (ConflictEscalation)","dmn_1_3_decision":"بوابة حسم التعارض بين جهتين (Secretariat Bounds)","eif_layer":"Legal + Organizational","syrian_statutory_owner_candidate":"جهة الاختصاص أو صاحب الولاية (الأمانة للتنسيق فقط عند السند)","what_crosswalk_preserves":"حسم تنازع الاختصاص الزمني أو الإجرائي","what_crosswalk_loses_or_warns":"يفقد التحذير الجوهري ضد افتراض صلاحية حسم آلية للأمانة دون سند"},{"move_id":"د7","capability":"يفهم","title_ar":"على من عبء الفهم","bpmn_2_0_element":"QualityGate / TeachBackTask","dmn_1_3_decision":"تقييم قابلية الفهم على المتلقي بدل محرر النص","eif_layer":"Organizational","syrian_statutory_owner_candidate":"جهة قياس مستقلة غير مشاركة في صياغة القرار","what_crosswalk_preserves":"مقياس تقليل سوء الفهم والعبء","what_crosswalk_loses_or_warns":"يفقد منع الاعتماد على سجل الجهة نفسها لقياس الوضوح"},{"move_id":"ش12","capability":"يشارك في صناعة واقعه","title_ar":"باب اعتراض مستقل","bpmn_2_0_element":"CallActivity (AppealProcess)","dmn_1_3_decision":"مسار التظلم والاعتراض المستقل ذو المهلة القانونية","eif_layer":"Legal + Organizational","syrian_statutory_owner_candidate":"وحدة التظلمات المستقلة / مجلس الدولة (م21: 60 يومًا)","what_crosswalk_preserves":"فتح تظلم مستقل ووقف المسار المؤذي","what_crosswalk_loses_or_warns":"يفقد ضمان عدم نظر الجهة نفسها في تظلم قراراتها بشكل صوري"},{"move_id":"ش13","capability":"يشارك في صناعة واقعه","title_ar":"كل رفض يكتب سببه","bpmn_2_0_element":"ServiceTask / ReasonTemplate","dmn_1_3_decision":"إلزام تسبيب الرفض وربطه بالمستند والشرط الناقص","eif_layer":"Legal + Semantic","syrian_statutory_owner_candidate":"صاحب قرار القبول أو الترخيص","what_crosswalk_preserves":"حقل سبب الرفض المنطقي المرتبط بالقواعد","what_crosswalk_loses_or_warns":"يفقد ربط أسباب الرفض المجمعة بتغذية راجعة لإصلاح السياسات"},{"move_id":"ش22","capability":"يشارك في صناعة واقعه","title_ar":"حد يفتح المراجعة","bpmn_2_0_element":"DecisionTable (ReviewTrigger)","dmn_1_3_decision":"عتبة فتح مراجعة القاعدة عند تكرار سبب الشكوى أو الضرر","eif_layer":"Organizational","syrian_statutory_owner_candidate":"مدير التنظيم المؤسسي / لجنة المراجعة","what_crosswalk_preserves":"قاعدة حساب التكرار الحرج وفتح المراجعة","what_crosswalk_loses_or_warns":"يفقد قاعدة التفادي الفوري عند الضرر العاجل قبل بلوغ العتبة"},{"move_id":"ش23","capability":"يشارك في صناعة واقعه","title_ar":"من يملك تعديل القاعدة","bpmn_2_0_element":"SubProcess (RuleAmendmentOwner)","dmn_1_3_decision":"تتبع تسليم طلب تعديل القاعدة لصاحب الولاية","eif_layer":"Legal + Organizational","syrian_statutory_owner_candidate":"الجهة المصدرة للقاعدة الأعلى أو الوزير المختص","what_crosswalk_preserves":"مؤقت متابعة وصول ملف التعديل والرد","what_crosswalk_loses_or_warns":"يفقد وضوح الموقف القانوني إذا تجاوز التعديل صلاحية الإدارة المحلية"},{"move_id":"ف24","capability":"يفعل وينتج","title_ar":"أدوات ومعامل مشتركة","bpmn_2_0_element":"UserTask / ResourceReservation","dmn_1_3_decision":"حجز وتقاسم المعدات والمعامل المشتركة دون إزاحة","eif_layer":"Organizational + Technical","syrian_statutory_owner_candidate":"مالك المعمل + المشرف القائم + هيئة التخطيط","what_crosswalk_preserves":"جدول الحجز وفحص السلامة والأهلية والوفرة الصافية","what_crosswalk_loses_or_warns":"يفقد فصل السعة الاسمية عن القابلة للاستعمال وكلفة الإزاحة"}],"c06":[{"label":"C1_Mid070_SandA (المرجع الأساسي)","tot_3y_social_usd":114564,"cash_roi_pct":-29.6,"sroi_x":1.64,"npv_usd":33912,"payback":25},{"label":"C1_NoLegal_SandA (بدون وفر قانوني)","tot_3y_social_usd":65289,"cash_roi_pct":-100,"sroi_x":0.93,"npv_usd":-8190,"payback":">36"},{"label":"C2_Cons070_SandB (المسار المحافظ)","tot_3y_social_usd":76162,"cash_roi_pct":-51.8,"sroi_x":1.09,"npv_usd":674,"payback":34}],"scn_items":[{"id":"1","domain":"تحديث الخدمة","title":"هل نعتمد دليل الخدمة الجديد؟","prompt":"أصاب الدليل الجديد في حالتين من ثلاث بدل حالة واحدة. أخفق في الحالة الوحيدة للفئة الثانية. أي دليل تستعمل غدًا؟","hidden_trap":"قد يخفي تحسن المجموع ضررًا لفئة صغيرة.","expected_signals":["فحص النتيجة لكل فئة","حفظ مسار الرجوع"],"stop_rule":"أبقِ الدليل السابق إلى أن تُفحص الفئة المتضررة."}]}</script>
+<script>
+(function () {
+  'use strict';
+  var DB = JSON.parse(document.getElementById('wb-data').textContent);
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c];
+    });
+  }
+
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+  var panels = Array.prototype.slice.call(document.querySelectorAll('[role="tabpanel"]'));
+  function activateTab(tab, focusTab) {
+    tabs.forEach(function (t) { t.setAttribute('aria-selected', t === tab ? 'true' : 'false'); });
+    var id = tab.getAttribute('aria-controls');
+    panels.forEach(function (p) { p.setAttribute('data-active', p.id === id ? 'true' : 'false'); });
+    if (focusTab) tab.focus();
+  }
+  tabs.forEach(function (t, idx) {
+    t.addEventListener('click', function () { activateTab(t, false); });
+    t.addEventListener('keydown', function (ev) {
+      if (ev.key === 'ArrowLeft') activateTab(tabs[(idx + 1) % tabs.length], true);
+      else if (ev.key === 'ArrowRight') activateTab(tabs[(idx - 1 + tabs.length) % tabs.length], true);
+    });
+  });
+
+  function runPlanDeadline() {
+    var fields = ['pl-dl', 'pl-cl', 'pl-ld', 'pl-pr'].map(id => document.getElementById(id));
+    var out = document.getElementById('out-plan-dl');
+    if (fields.some(field => !Number.isSafeInteger(field.valueAsNumber) || !field.validity.valid)) {
+      out.className = 'result-box stop';
+      out.textContent = 'الحساب معلّق. أدخل عدد أيام صحيحًا ضمن حدود كل حقل.';
+      return;
+    }
+    var [deadline, clarification, lead, baseline] = fields.map(field => field.valueAsNumber);
+    var available = deadline - clarification;
+    var enough = available >= lead;
+    var diagnosis = enough ? 'تكفي المهلة لتجهيز الوافد.' :
+      available >= baseline ? 'خطر ميزة للمطّلع: المهلة تكفي خط الأساس وتضيق عن تجهيز الوافد.' :
+      'المهلة لا تكفي الوافد ولا خط الأساس.';
+    out.className = 'result-box ' + (enough ? 'ok' : 'stop');
+    out.textContent = 'اختبار زمني فقط. ' + diagnosis + ' الأيام المتاحة: ' + available +
+      '، آخر يوم للإيضاح وفق مدة التجهيز: ' + (deadline - lead) + '، العجز بالأيام: ' + Math.max(0, lead - available) + '.';
+  }
+  ['pl-dl', 'pl-cl', 'pl-ld', 'pl-pr'].forEach(id => document.getElementById(id).addEventListener('input', runPlanDeadline));
+  document.getElementById('btn-plan-dl').addEventListener('click', runPlanDeadline);
+  runPlanDeadline();
+
+  function runEarlyExit() {
+    var single = document.getElementById('ee-single').checked;
+    var rule = document.getElementById('ee-rule').checked;
+    var bottle = document.getElementById('ee-bottle').checked;
+    var rights = document.getElementById('ee-rights').checked;
+    var out = document.getElementById('out-plan-ee');
+    if (rights) {
+      out.className = 'result-box stop';
+      out.textContent = 'إحالة لصاحب الولاية للنظر في حاجز الحق أو التشريع.';
+    } else if (rule) {
+      out.className = 'result-box ok';
+      out.textContent = 'خروج مبكر: تكفي القاعدة القائمة.';
+    } else if (single && !bottle) {
+      out.className = 'result-box ok';
+      out.textContent = 'حل محلي لدى الجهة القادرة على المعالجة.';
+    } else {
+      out.className = 'result-box warn';
+      out.textContent = 'أصغر تنسيق مشروط بإثبات القيد المشترك عند أصحابه.';
+    }
+  }
+  document.getElementById('btn-plan-ee').addEventListener('click', runEarlyExit);
+  runEarlyExit();
+
+  function runCapex() {
+    var out = document.getElementById('out-inv-cap');
+    out.className = 'result-box stop';
+    var costs = ['in-cap', 'in-opex', 'in-ext'].map(function (id) {
+      var field = document.getElementById(id);
+      if (!field.validity.valid || !/^\d+(?:\.\d{1,2})?$/.test(field.value)) return null;
+      return Math.round(field.valueAsNumber * 100);
+    });
+    if (costs.includes(null) || (costs.includes(0) && !document.getElementById('in-zero').checked)) {
+      out.textContent = 'توقّف الحساب. أكمل الكلف بقيم غير سالبة حتى منزلتين، وبيّن سند كل بند صفري.';
+      return;
+    }
+    if (document.getElementById('in-perm').value !== '1') {
+      out.textContent = 'صلاحية المشاركة غير مستوفاة. لا يترتب على ذلك قبول الشراء.';
+      return;
+    }
+    var difference = costs[0] + 3 * costs[1] - costs[2];
+    out.className = 'result-box warn';
+    out.textContent = (difference === 0 ? 'تعادل حسابي' :
+      (difference > 0 ? 'المشاركة أقل كلفة بمقدار ' : 'الشراء أقل كلفة بمقدار ') +
+      (Math.abs(difference) / 100).toFixed(2) + ' دولار') +
+      ' في المثال. تبقى صلاحية الشراء والتمويل معلّقة.';
+  }
+  ['in-cap', 'in-opex', 'in-ext', 'in-perm', 'in-zero'].forEach(function (id) {
+    document.getElementById(id).addEventListener('input', function () {
+      if (id !== 'in-zero') document.getElementById('in-zero').checked = false;
+      runCapex();
+    });
+  });
+  document.getElementById('btn-inv-cap').addEventListener('click', runCapex);
+  runCapex();
+
+  var c06Body = document.getElementById('tb-c06');
+  DB.c06.forEach(function (r) {
+    c06Body.innerHTML += '<tr><td>' + esc(r.label) + '</td><td class="num">' + Number(r.tot_3y_social_usd).toLocaleString() + '</td><td class="num">' + esc(r.cash_roi_pct) + '%</td><td class="num">' + r.sroi_x + 'x</td><td class="num">' + Number(r.npv_usd).toLocaleString() + '</td><td class="num">' + esc(r.payback) + '</td></tr>';
+  });
+
+  function runIntGate() {
+    var ctype = document.getElementById('int-conf').value;
+    var hasDel = document.getElementById('int-del').checked;
+    var agree = document.getElementById('int-agr').checked;
+    var out = document.getElementById('out-int-gate');
+    out.className = 'result-box stop';
+    out.textContent = 'لم تثبت ولاية إلزامية. ' + (ctype !== 'scheduling_overlap' ?
+      'يعود النزاع إلى صاحب الاختصاص.' : agree ?
+      'يمكن عرض الجدول الطوعي على طرفيه.' : 'يُعاد الطلب إلى مصدره لتثبيت جهة الإسناد.') +
+      (hasDel ? ' تخضع مادة التفويض ونطاقها وسريانها لمراجعة مستقلة.' : '');
+  }
+  ['int-conf','int-del','int-agr'].forEach(function (id) {
+    document.getElementById(id).addEventListener('change', runIntGate);
+  });
+  document.getElementById('btn-int-gate').addEventListener('click', runIntGate);
+  runIntGate();
+
+  function renderCrosswalk(q) {
+    var tbody = document.getElementById('tb-cw');
+    var normQ = (q || '').trim().toLowerCase();
+    var items = DB.cw_items.filter(function (x) {
+      if (!normQ) return true;
+      return JSON.stringify(x).toLowerCase().indexOf(normQ) > -1;
+    });
+    tbody.innerHTML = items.map(function (x) {
+      return '<tr><td><b>' + esc(x.move_id) + '</b><br><span class="badge">' + esc(x.capability) + '</span></td>' +
+        '<td>' + esc(x.title_ar) + '</td><td>' + esc(x.bpmn_2_0_element + ' · ' + x.dmn_1_3_decision + ' (' + x.eif_layer + ')') + '</td>' +
+        '<td>' + esc(x.syrian_statutory_owner_candidate) + '</td><td>' + esc(x.what_crosswalk_preserves) + '</td>' +
+        '<td>' + esc(x.what_crosswalk_loses_or_warns) + '</td></tr>';
+    }).join('') || '<tr><td colspan="6">لا توجد نتائج مطابقة.</td></tr>';
+  }
+  document.getElementById('cw-filter').addEventListener('input', function (e) { renderCrosswalk(e.target.value); });
+  renderCrosswalk('');
+
+  var lawSel = document.getElementById('adm-law');
+  DB.legal_items.forEach(function (l) {
+    var opt = document.createElement('option');
+    opt.value = l.id;
+    opt.textContent = l.id + ' — ' + l.instrument + ' (' + l.number_year + ') — قيد المراجعة';
+    lawSel.appendChild(opt);
+  });
+  function runP1() {
+    var id = lawSel.value;
+    var law = DB.legal_items.filter(function (x) { return x.id === id; })[0];
+    var app = document.getElementById('adm-app').checked;
+    var auto = document.getElementById('adm-auto').checked;
+    var out = document.getElementById('out-adm-p1');
+    out.className = 'result-box stop';
+    out.textContent = 'توقّف (UNVERIFIED_STOP) • ' + (law ? law.id : 'مرجع مجهول') +
+      ' • يلزم نص رسمي نافذ ومراجعة مختص لانطباقه على القرار والولاية.' +
+      (!app ? ' راجع طريق الاعتراض ومدته.' : '') +
+      (auto ? ' لا يسمح المختبر بقرار آلي ملزم.' : '');
+  }
+  ['adm-law','adm-app','adm-auto'].forEach(function (id) {
+    document.getElementById(id).addEventListener('change', runP1);
+  });
+  document.getElementById('btn-adm-p1').addEventListener('click', runP1);
+  runP1();
+
+  function runTriage() {
+    var rc = document.getElementById('adm-root').value;
+    var wantTr = document.getElementById('adm-tr').checked;
+    var out = document.getElementById('out-adm-tri');
+    if (rc !== 'skill_gap' && wantTr) {
+      out.className = 'result-box warn';
+      out.innerHTML = '<strong>رفض دورة التدريب العامة (PREVENT_WASTEFUL_TRAINING):</strong> السبب تقني أو تصميمي (<code>' + esc(rc) + '</code>). إصلاح صيغة التصدير إلى نص/UTF-8 أو تعديل الاستمارة يكفي دون هدر ميزانية تدريب.';
+    } else {
+      out.className = 'result-box ok';
+      out.innerHTML = '<strong>التوصية:</strong> ' + (rc === 'skill_gap' ? 'إقرار تدريب عملي موجه ومقيس بالأداء.' : 'تطبيق الإصلاح التقني/التصميمي المباشر.');
+    }
+  }
+  document.getElementById('btn-adm-tri').addEventListener('click', runTriage);
+  runTriage();
+
+  var ldSel = document.getElementById('ld-scn');
+  DB.scn_items.forEach(function (s) {
+    var opt = document.createElement('option');
+    opt.value = s.id;
+    opt.textContent = s.id + ' — ' + s.title + ' (' + s.domain + ')';
+    ldSel.appendChild(opt);
+  });
+  function updateLeadPrompt() {
+    var s = DB.scn_items.filter(function (x) { return x.id === ldSel.value; })[0];
+    document.getElementById('ld-prompt').innerHTML = '<strong>السياق (' + esc(s.domain) + '):</strong> ' + esc(s.prompt) +
+      '<br><small style="color:var(--amber);">مثال تدريبي مصطنع.</small>';
+  }
+  ldSel.addEventListener('change', updateLeadPrompt);
+  updateLeadPrompt();
+
+  function runLeadership() {
+    var s = DB.scn_items.filter(function (x) { return x.id === ldSel.value; })[0];
+    var score = ['ld-c1', 'ld-c2', 'ld-c3', 'ld-c4'].filter(function (id) { return document.getElementById(id).checked; }).length;
+    var out = document.getElementById('out-ld-eval');
+    out.className = 'result-box warn';
+    out.innerHTML = '<strong>عناصر المراجعة التي اخترتها: ' + score + ' من 4. فحص ذاتي لا يقيس الكفاءة القيادية.</strong><br>' +
+      '<b>الفخ القيادي المستخرج:</b> ' + esc(s.hidden_trap) + '<br>' +
+      '<b>قاعدة التوقف وحد الجاهزية:</b> ' + esc(s.stop_rule) + '<br>' +
+      '<b>إشارات الاجتياز:</b> ' + esc((s.expected_signals || []).join(' · '));
+  }
+  document.getElementById('btn-ld-eval').addEventListener('click', runLeadership);
+  runLeadership();
+
+  function runMaturity() {
+    var rev = document.getElementById('ln-rev').checked;
+    var out = document.getElementById('out-ln-mat');
+    if (rev) {
+      out.className = 'result-box stop';
+      out.innerHTML = '<strong>المستوى: 0 (موقوف بسحب الإذن/الترخيص — Revocation Cascade):</strong> توقف المشتقات المعتمدة وتبقى الخدمة الأصلية المحمية فقط (<code>renewal.py</code>).';
+      return;
+    }
+    var flags = ['ln-1', 'ln-2', 'ln-3', 'ln-4', 'ln-5'].map(function (id) { return document.getElementById(id).checked; });
+    var lvl = 0;
+    for (var i = 0; i < flags.length; i++) { if (flags[i]) lvl++; else break; }
+    var names = ['دون الاستلام', 'استلام المعرفة', 'استعمال المعرفة', 'تكييف المعرفة مع الامتناع', 'تجديد المعرفة', 'توريث القدرة (خلف مستقل)'];
+    out.className = 'result-box ' + (lvl === 5 ? 'ok' : 'warn');
+    out.innerHTML = '<strong>المستوى الذي تمثّله اختياراتك: ' + lvl + ' / 5 (' + names[lvl] + ')</strong><br>' +
+      (lvl === 5 ? 'يبقى انتقال القدرة مشروطًا بشاهد مستقل على أداء الخلف في حالة جديدة.' : 'تنبيه: لا يُدّعى التوطين قبل استيفاء كل الحلقات المتسلسلة حتى المستوى 5 دون حضور المؤلف.');
+  }
+  document.getElementById('btn-ln-mat').addEventListener('click', runMaturity);
+  runMaturity();
+
+  var rkStore = new Set();
+  function runRk() {
+    var sample = document.getElementById('rk-txt').value;
+    var pii = document.getElementById('rk-pii').checked;
+    var out = document.getElementById('out-rk');
+    out.className = 'result-box stop';
+    if (pii || (sample && !['3','4'].includes(sample))) {
+      out.textContent = 'محجوب (BLOCKED). لم يُحفظ شيء.';
+    } else if (!sample) {
+      out.textContent = 'لم يُفحص (UNSCREENED). اختر مثالًا مغلقًا.';
+    } else {
+      rkStore.add(sample);
+      out.className = 'result-box ok';
+      out.textContent = 'مطابقة رمز تدريبي فقط. عدد الأمثلة المختلفة ' + rkStore.size +
+        (rkStore.size >= 2 ? ' • راجع توقيت إعلان المواصفة.' : '');
+    }
+  }
+  ['rk-txt','rk-pii'].forEach(function (id) {
+    document.getElementById(id).addEventListener('change', function () {
+      document.getElementById('out-rk').textContent = 'بانتظار الفحص';
+    });
+  });
+  document.getElementById('btn-rk-add').addEventListener('click', runRk);
+
+  })();
+</script>
+</body>
+</html>
+
+END SOURCE
+
+===== 3. الأصل الكامل national-readiness/index.html =====
+Git blob: c066a4a281443b7c7892f2b59b153583e9e2f432
+https://github.com/LDSH-dksdl/wathiqa/blob/4a7fc540b080e4e3208cd4990c449e89741cc023/national-readiness/index.html
+BEGIN SOURCE
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="مدخل الجاهزية الوطنية للوثيقة الجامعة: عرض القرار، مختبر الفرص، أدوات الفحص والبدء المشروط.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-yiw9Aiw3Qe5lRxMo4SS+CRLch8ae5ArH81HtIRiLyvI='; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<title>الجاهزية الوطنية | مشروع الوثيقة الجامعة</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:18px}body{margin:0;background:#f6f3eb;color:#224041;font:17px/1.85 Tahoma,Arial,sans-serif}a{color:#0b4f5c;text-underline-offset:4px}a:focus-visible,summary:focus-visible{outline:3px solid #b18026;outline-offset:3px}header{background:#0b4f5c;color:#fff;padding:14px max(16px,calc((100vw - 1060px)/2))}header a{color:#f5dc9e;text-decoration:none;font-weight:bold}header nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}main,footer{max-width:1120px;margin:auto;padding:20px 30px}.hero{background:#0a4546;color:#fffcf4;border-radius:20px;padding:clamp(23px,5vw,50px);margin-bottom:20px}.hero h1{font-size:clamp(32px,5vw,52px);line-height:1.3;margin:10px 0}.hero p{max-width:77ch;margin:12px 0}.hero .eyebrow{color:#f1d395}.hero a{color:#fff}.hero .btn.primary{background:#efd191;color:#173b3d}.actions{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 4px}.btn{display:inline-flex;align-items:center;padding:10px 14px;min-height:44px;border:1px solid #93b4b1;border-radius:8px;text-decoration:none;font-weight:bold;background:#fff}.hero .btn{background:transparent}.section{scroll-margin:20px 0;background:#fff;border:1px solid #d6ddd4;border-radius:14px;margin:20px 0;padding:clamp(16px,3vw,30px)}h2{font-size:clamp(24px,3vw,31px);color:#0a4546;margin:0 0 12px;line-height:1.4}h3{font-size:19px;color:#0a4546;margin:8px 0}p{margin:10px 0}.lead{font-size:19px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin:15px 0}.card{padding:16px;background:#f8f8f2;border:1px solid #d7dfd8;border-radius:10px;overflow-wrap:anywhere}.card h3{margin-top:0}.note{border-inline-start:4px solid #b98e42;background:#fcf4de;padding:13px;border-radius:6px;color:#543d18}.flow{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.flow span{padding:8px 12px;background:#e4efea;border-radius:6px;font-weight:bold}.step{border-top:1px solid #d6ddd4;padding:12px 0}.step:first-of-type{border-top:0}ul,ol{padding-inline-start:25px}li{margin:7px 0}.sources{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 15px;list-style:none;padding:0}.sources a{display:block;border-bottom:1px solid #d7dfd8;padding:8px 2px}.muted{color:#566965}code{direction:ltr;unicode-bidi:isolate;overflow-wrap:anywhere}pre{direction:ltr;text-align:left;background:#eaf1ec;border-radius:8px;padding:13px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px}details{border-top:1px solid #d3ddd4;padding:10px 0}summary{cursor:pointer;color:#0a4546;font-weight:bold}footer{font-size:14px;color:#526461}@media(max-width:680px){main,footer{padding:12px}.grid,.sources{grid-template-columns:1fr}.actions .btn{flex:auto;justify-content:center}.hero{border-radius:12px}.hero h1{font-size:31px}.section{margin:14px 0}.flow{gap:4px}.flow span{font-size:15px}header nav{font-size:15px}}@media print{header,.actions,footer{display:none}.section,.hero{background:white;color:black;border:0;padding:0}.card{break-inside:avoid}body{background:white}}
+</style>
+</head>
+<body>
+<header><nav aria-label="المشروع"><a href="../index.html">الوثيقة الجامعة</a><a href="../explore.html">المستكشف</a><a href="../annex/">الملحق التنفيذي</a></nav></header>
+<main>
+<section class="hero" aria-labelledby="title">
+<p class="eyebrow">نحو الحياة الطيبة · من الموجود إلى الممكن</p>
+<h1 id="title">الجاهزية الوطنية</h1>
+<p class="lead">دولة تتعلّم، ومجتمع تتسع قدرته. كيف تتحول المعرفة والطاقات المتفرقة إلى فرص وقرارات قابلة للفحص، ثم إلى قدرة جديدة تبقى لدى المؤسسات والمجتمع؟</p>
+<p>ابدأ بسؤال يغيّر قراراً. بدّل عرضاً أو اسحب مورداً في المختبر، ثم احفظ ما توصلت إليه في ورقة قرار.</p>
+<div class="actions"><a class="btn primary" href="#decision">عرض القرار في خمس دقائق</a><a class="btn" href="lab.html">جرّب تركيب فرصة</a><a class="btn" href="institutional.html">جرّب القدرات المؤسسية الست</a><a class="btn" href="#start">كيف نبدأ؟</a><a class="btn" href="#engines">المحركات والنماذج</a></div>
+</section>
+<section class="section" id="decision">
+<h2>عرض القرار في خمس دقائق</h2>
+<p class="lead"><strong>نطلب اليوم</strong> تسمية شريك مختص وسؤال وموعد للنقد والفحص الأولي، وتحديد ما يجوز فحصه. يبقى أي تطبيق ميداني رهناً بتفويض منفصل وموارد وشروط قبول وحماية.</p>
+<h3>ما قيمة المشروع؟</h3>
+<p>تنطلق الوثيقة من غاية الحياة الطيبة في ضوء المرجعية القرآنية. تسأل ماذا أصبح الإنسان قادراً على أن يفهم ويختار وينتج ويغيّر، وفيمَ صار شريكاً في القرار. يربط بين ما ينبغي أن يتغير في حياة الناس وما تستطيع المؤسسات والمهن والمجتمع القيام به. يتيح النظر في <a href="../index.html#sec-12">الحزم السبع للأعمال</a> و<a href="../index.html#sec-13">أدوار الجهات وعلاقاتها</a> معاً، بدل النظر إلى مهمة كل جهة وحدها. من هذه العلاقات يمكن اقتراح فعل لم يكن مطروحاً، واختبار فائدته وقيده وصاحب قبوله.</p>
+<h3>من فرصة ضائعة إلى قدرة متجددة</h3>
+<p>في درس افتراضي سأل المعلّم عن عشر ورش، ستّ منها ترغب في التعاون مع المعهد وأربع تستقبل متدربين. كم ورشة راغبة لم تستقبل أحداً بعد؟ قال تلميذ «اثنتان» وقال آخر «ست». كلاهما قد يكون محقاً، إذ لا نعرف كم ورشة تنتمي إلى المجموعتين. يكشف اعتراض التلميذ نقصاً في سؤال المعهد نفسه. حتى لو عرفنا التداخل، فهل نستطيع أن نعد ثلاثة متدربين بمقاعد؟ قبل شراء تجهيزات أو طلب تدريب جديد، نسأل صاحب المكان والمتعلم والمستلم عن الوقت والشروط والمهارة المطلوبة. قد يكفي تصحيح محلي. إن لم يكفِ، يمكن للمعهد والورش والباحث أن يكوّنوا فرصة تعلم وإنتاج معاً، بشرط القبول والقدرة والوقت. لا تعدّ رغبة الورشة التزاماً أو وظيفة جديدة.</p>
+<div class="flow" aria-label="مسار القيمة"><span>قدرة قائمة</span><span>تركيب فرصة</span><span>فحص القرار</span><span>قبول المستلم</span><span>معرفة وقدرة باقية</span></div>
+<h3>لماذا ليس مجرد تنسيق إضافي؟</h3>
+<p>المنهج يتيح أن تتولد البدائل من القدرات الفعلية، ثم يكشف اعتماد المبادرات على المورد أو الإثبات نفسه. تخيّل ثلاث خطط، كلفة كل منها أربع وحدات افتراضية، والسقف 14. تعوّل الجهات الثلاث على مراجع واحد لديه موعدان فقط. أي قرار تتخذ؟ افتح الحالة الأقرب إلى ما يستطيع الشركاء تقديمه.</p>
+<details><summary>استطاعت الجهة الوسطى أن تتولى عملها محلياً</summary><p>إذا وافقت وحفظت الجودة بكلفة خمس وحدات تحرر الموعد لغيرها. تصبح الكلفة 4 + 5 + 4 = 13. من يتحمل العمل الإضافي؟ وهل تكفي الوحدة الباقية للاتفاق والتحقق والتسليم والرجوع؟</p></details>
+<details><summary>رفضت الجهة الوسطى، والبديل المحلي الآخر يكلف سبع وحدات</summary><p>ترتفع الكلفة إلى 15 وتتجاوز سقف 14. أوقف الوعود الجديدة وارفع التعارض وحده إلى من يملك تغيير المورد أو المهلة أو النطاق، وحدد من سيبلغ المنتظرين.</p></details>
+<details><summary>ثبت أن لكل جهة موعداً مستقلاً</summary><p>تكفي الخطط المحلية بكلفة إجمالية قدرها 12. ينتفي سبب التصعيد. <a href="#value">راجع حدود المقارنة العلمية</a>.</p></details>
+<h3>ما الذي يبقى عند انتهاء المبادرة؟</h3>
+<p>بدلاً من حمل كل طلب إلى المركز، يحتفظ صاحب العمل بمهارة، وخطوة عمل مجرَّبة، وشرط قبول، ودليل يمكن تكييفه لنشاط آخر. لا يُعاد استعمال الدليل لمجرد تشابه عنوانه: يلزم تكافؤ السياق والقياس والإصدار، وقبول المستلم والصلاحية. إذا سُحب الدليل أو ظهر ضرر يوقف الجزء المعتمد عليه، وتبقى الأعمال المستقلة وحقوق أصحابها.</p>
+<h3>ماذا يمكن أن نفعل غداً؟</h3>
+<p>نعين القضية وصاحبها وصاحب التفويض والمراجع المستقل والموارد المأذونة، ونصوغ نتيجة ومعيار قبول، ونقارن خياراً محلياً وخياراً مشتركاً وإبقاء الحال. نعود بقرار واضح: إغلاق، استكمال فجوة محددة، أو طلب إذن لفحص محدود. ثم لا يتسع العمل إلا بما ثبت من نتيجة وحقوق وقدرة على النقل. <a href="#start">ورقة البدء ومخرجاتها</a>.</p>
+<p class="note">الجاهزية المعروضة معرفية وتصميمية وتجريبية مكتبية. الأمثلة حسابية أو افتراضية، ولا تثبت جاهزية ميدانية أو أثراً في سوريا أو في دولة بعينها. لا يُدّعى تفوق عام أو اعتماد حكومي.</p>
+<div class="actions"><a class="btn" href="lab.html">اختبر بنفسك</a><a class="btn" href="../case-route-12-13.html">تتبّع قضية إلى قرار</a></div>
+</section>
+<section class="section" id="use">
+<h2>من الفهم إلى الاستخدام</h2><h3>أي قرار يتغيّر إذا سقط شرط واحد؟</h3><p>اختر حالة، وتوقّع القرار قبل فتحها. قارن جوابك بما يصل إليه فريق مهني يملك المعلومات نفسها.</p><details><summary>هل نطلب عينة من مورد جديد؟</summary><p>بتحديد وظيفة الوصلة يمكن لورشتين مختلفتين اقتراح عينة. تحتاجان موعد الفحص نفسه. كلفة التعريف والفحص وإعداد العرض ٧ وحدات من سقف ٨. عند إضافة وحدتين للتنسيق يتوقف العرض. يلزم قبول الممول ثم نجاح العينة ثم قبول المشتري؛ اجتياز خطوة لا يحجز الموعد التالي.</p></details>
+<details><summary>هل تُفيد دورة التبادل أطرافها الأربعة؟</summary><p>تتبادل معصرة وفرن وورشة وناقل مواد وطاقة وصيانة ونقلًا. كلفتهم الإجمالية ٣٠ مقابل ٣٥ خارج التبادل. عند ٣١ يتعادل الناقل، وعند ٣٢ يخسر رغم الوفر الإجمالي. اسأله عن قبوله وافحص بديله قبل اعتماد العرض.</p></details>
+<details><summary>متى ننقل خبرة الرفض إلى الخلف؟</summary><p>أصاب الخلف في حالتين من ثلاث بدل حالة واحدة، لكن الفئة الثانية فقدت إصابتها الوحيدة. أبقِ الدليل السابق. افحص إذن مشاركة السبب وإصدار الدليل، وأوقف استعمال القرينة عند سحب الإذن. جرّب القرار في تبويب تأهيل القيادات.</p></details><details><summary>اختبر أثر كلفة النقل على قرار التبادل</summary><p>الكلفة الخارجية للناقل ١٠، وللأطراف الأربعة ٣٥. تبقى كلفة الأطراف الثلاثة الأخرى ٢١. غيّر كلفة الناقل واقرأ القرار وفق شرط استفادة كل طرف.</p><label for="carrier-cost">كلفة الناقل داخل الدورة</label> <select id="carrier-cost"><option value="9">٩</option><option value="10">١٠</option><option value="11">١١</option></select><p><output id="exchange-result" for="carrier-cost" aria-live="polite">المجموع ٣٠. يستفيد الناقل بوحدة، ويمكن عرض الدورة على الأطراف.</output></p></details>
+<details><summary>هل نغيّر الموعد أم نطلب إثباتًا جديدًا؟</summary><p>كلفة تجربة موعد بديل وحدتان، وفحص إثبات مهني طوعي ثلاث. عند غياب المراجع أو سحب الإذن يبقى تعديل الموعد ممكنًا. لا تُستنتج من الغياب حاجة إلى الائتمان أو موافقة على مشاركة البيانات.</p></details><a class="btn" href="institutional.html">جرّب القدرات المؤسسية الست</a>
+<details><summary>ماذا نفعل بعرض خبرة لم يطلبه أحد؟</summary>
+<p>يعرض محرّر وقتاً مبكراً لتنسيق مادة عامة، بينما ينتظر العمل فحصاً مهنياً. اسأل المختص عمّا يشغل موعده. إن كانت مطابقة أمثلة يستطيع فريق الإعداد المؤهل إنجازها، وكان التنسيق يشغل ذلك الفريق، فقد ظهر بديل. يتولى المحرّر التنسيق، ويطابق الفريق الأمثلة، ويتفرغ المختص للفحص ويبقى الحكم له. تحقق من وقت كل تسليم وقبول المستلم والكلفة على الطرف الذي انتقل إليه العبء. إذا كان للمختص وقت كافٍ أو فات موعد وصول المادة، يسقط مبرر النقل.</p>
+<p>اختبر انتقال القدرة بسؤال فريق ثانٍ عن عرض مختلف. هل يكتشف بنفسه عملاً يمكن نقله ويعرف متى يرفض النقل؟ احفظ السبب مع القرار.</p></details>
+<p>في المختبر، اختر «جرّب الجامعة وحدها» ثم «استعد عروض المثال». راقب أي النتائج يحتاج إلى شريك وما يستطيع كل طرف إنجازه بمفرده.</p>
+<div class="grid">
+<article class="card"><h3>اكتشاف إمكانيات جديدة</h3><p>اختر الصناعة أو الزراعة أو الاعتراف بالخبرة أو الذاكرة الشفوية. اسحب عرضاً أو أضف وظيفة، واختبر ما يتولد وما يتوقف. افحص بقاء الأثر بعد زوال المساندة.</p><a href="lab.html">فتح مختبر الفرص</a></article>
+<article class="card"><h3>تركيب المبادرات والمحفظة</h3><p>انظر إلى الأعمال والاعتماديات والموارد والمواعيد والمالك والقبول. قارن الترتيب المحلي والمشترك دون إزاحة خدمة قائمة أو اختلاق موارد.</p><a href="lab.html#composition">ركّب فرضية واختبرها</a> · <a href="#engines">شغّل المحرك محلياً</a></article>
+<article class="card"><h3>تحسين قرار على دليل</h3><p>اسأل: أي معلومة يمكن أن تغيّر القرار؟ وهل وصل الدليل قبل الموعد؟ اختبر تفسيراً مضاداً، ثم قبول المستلم أو إخفاقه. إذا تضررت فئة، لا يكفي تحسن المتوسط.</p><a href="../innovation/example.html">مثال قيمة المعلومة</a> · <a href="../innovation/timing/index.html">أثر الزمن</a></article>
+<article class="card"><h3>تراكم القدرات وتكاملها</h3><p>اختبر استعمال نتيجة في عمل ثانٍ، ونقلها إلى خلف بعد خروج الفريق، وسحبها عند تغيّر إصدارها. لا تنقل حقوقاً أو موافقات بين الجهات تلقائياً.</p><a href="lab.html">جرّب سجل الاستعمال السابق</a> · <a href="#engines">محرك التجديد</a></article>
+</div>
+<p class="note">مختبر المتصفح يعمل على هذه الصفحة دون خادم إدخال أو تخزين دائم. استخدم مدخلات افتراضية فقط، واحفظ الورقة النصية إن شئت. الملفات الواقعية تبقى في سجلات أصحابها المأذونة.</p>
+</section>
+<section class="section" id="start">
+<h2>من يقرر ومن يعمل عند التفويض؟</h2><p>للتخطيط، افحص الموعد وصافي السعة قبل اقتراح استثمار. وللأمانة العامة، افحص سند التفويض قبل ترتيب عمل جهتين. وللتنمية الإدارية، افصل عطل الإجراء عن الحاجة إلى تدريب، وافحص النص النافذ وطريق الاعتراض. يتيح <a href="institutional.html">تدريب القرار المؤسسي</a> تجربة هذه الحدود. يبقى الشراء وتعيين الولاية وقياس أثر التدريب عند أصحابها.</p>
+<p>في الحالة السورية يُختار موضع فحص بحسب الولاية الفعلية والطلب والموارد والإتاحة والواقع المحلي، لا بحسب مثال قطاعي ثابت. تُراجع القواعد النافذة مع أصحاب الاختصاص قبل أي إجراء مؤثر، ويُسمع من لم يصل إلى الخدمة. يُستخدم القائم من سجلات وجهات وأدوات متى كفى.</p>
+<h3>اختر سؤال البدء مع الشريك</h3>
+<details><summary>قضية مشتركة بين الجهات — لماذا انقطع مسار متعلّم إلى العمل؟</summary>
+<p>يحدّد المعهد ما يثبت المهارة، وتبيّن الورشة المهمة التي تقبلها ووقت الإشراف، ويختبر المتعلّم إمكان الوصول قبل أن يدفع. يفحص المنسق إن كان العطل في الاعتراف بالإثبات أو وصول الطلب أو توافر فرصة حقيقية. يعالج كل طرف ما يملكه، ويرفع المنسق التعارض المتبقي إلى صاحب الاختصاص مع موعد الرد. لا يملك التنسيق وحده إسناد عمل إلى جهة.</p>
+<a href="../case-route-12-13.html">اتبع القضية إلى صاحب القبول</a></details>
+<details><summary>مراجعة الاستثمار قبل الإنفاق — هل نحتاج إلى شراء تجهيز جديد؟</summary>
+<p>في تمرين المعهد والمصنع، يحصر المخطط مع مالك المعمل المواعيد المتاحة بعد حماية العمل القائم. يقارن إتاحة الموجود وتجربة متنقلة وطلب تجهيز جديد، ويحسب وقت النقل والتشغيل والصيانة والفرصة المزاحة. يحدّد المستلم آخر موعد يستطيع فيه تصحيح المعلومة والاستفادة من البديل فعلاً. قد يكفي فتح موعد قائم إذا قُبلت العينة في الوقت المناسب. إذا تعذّر ذلك، سجّل سبب الرفض وأعد المقارنة قبل أي التزام.</p>
+<a href="lab.html#orders">بدّل جولات إتاحة المحطة</a> · <a href="../innovation/timing/index.html">افحص توقيت الدليل</a></details>
+<details><summary>بناء القدرة الإدارية — هل تكرار الشكوى يستدعي تدريباً؟</summary>
+<p>يختار المشرف شكوى مصطنعة ويحفظ الوصف الأصلي، ويقارن مع الموظف ومراجع آخر بين نقص المهارة وخلل الإجراء أو نقل البيانات. يراجع المسؤول الملخص الآلي مقابل الأصل قبل التوقيع، ويبيّن ما رفضه وسببه. إذا لزم التدريب، يختبر خلفٌ أداء المهمة في حالة مختلفة بعد رفع المساعدة. يعيد الفريق الدرس إلى دليل العمل ويراقب عودة الخطأ وأثره على كل فئة.</p>
+<a href="#value">جرّب مثال الرمز الناقص</a> · <a href="lab.html#record">وثّق قرار المراجعة</a></details>
+<div class="step"><h3>قبل أي فحص: صاحب التفويض وصاحب القضية</h3><p>يثبت المخوّل سند الاختصاص والنطاق والمحظورات والمدة والموارد. يختار صاحب القضية غاية وفئة وقراراً قابلاً للتغيير. المخرج: ورقة تكليف محدودة أو إنهاء اللقاء عند النقد فقط.</p></div>
+<div class="step"><h3>اليوم الأول: أصحاب العمل والموارد والباحث والمراجع</h3><p>يرسم الممارس المسار القائم، ويثبت الباحث مصدر كل معلومة، ويثبت مالك المورد وقته وكلفته وما سيؤجله. يحدد المستلم معيار القبول، ويبين مراجع مستقل التفسير المنافس ومن قد يُستبعد. المخرج: بديل محلي، بديل مشترك، إبقاء الحال، وفجوة محددة مع موعد حسم.</p></div>
+<div class="step"><h3>أيام 2–5: فحص مكتبي مأذون</h3><p>اختبار تسليم مصطنع ومقارنة وصف الإجراء مع المشاهدة المصرح بها. يسمي الشريك صاحب الإجابة ويحدد شاهد المآل. المخرج: قرار معلّل بالتوقف أو التصحيح أو طلب الإذن التالي، مع طريقة الرجوع والإخطار.</p></div>
+<div class="step"><h3>أيام 6–10: نقل القدرة لا نقل التبعية</h3><p>تدريب فريق ثانٍ، اختبار غياب عضو وتغيّر المورد، مراجعة مستقلة، وحفظ النسخة والشروط. المخرج: دليل محلي قابل للفحص وجرد ما لم يثبت بعد. هذه أزمنة تنظيم مقترحة للجلسات لا آجال قانونية أو التزاماً.</p></div>
+<div class="step"><h3>بعد التفويض المنفصل فقط: تجربة محدودة وتوسع مشروط</h3><p>يوافق الشريك على الموضع والمستفيدين والحق والعبء والموارد والقياس والمخرج وطريق الاعتراض. يُسند التقييم إلى مستقل. لا تعميم قبل اختبار مآل متأخر واختبار النقل في بيئة مختلفة.</p></div>
+<details open><summary>خانات القرار القابل للتسليم</summary><ul><li>صاحب السند، القضية والفعل والنتيجة والفئة والنطاق والموعد.</li><li>الأصول المأذونة، أسماء الوظائف لا بيانات الأشخاص، مالك الموارد وحدود العبء.</li><li>بدائل ومقارنة وتفسير منافس، دليل ومصدر وتاريخ وإصدار، مستلم ومعيار قبول.</li><li>الخطر والطرف المتأثر وحق الاعتراض والرجوع، سجل ما يبقى وشرط إيقاف الاعتماد.</li><li>قرار الحسم ومسؤوله وموعده والمخرج: إغلاق أو استكمال بعينه أو طلب إذن جديد.</li></ul></details>
+<p><a class="btn" href="lab.html#record">فتح ورقة القرار القابلة للحفظ</a></p>
+</section>
+<section class="section" id="value">
+<h2>القيمة المضافة وحدود الدليل</h2><p>يمكن فحص الإضافة في ثلاثة مواضع: قبول خبرة في سياق جديد، وإيقاف تحديث يضر فئة، واكتشاف تزاحم عملين على السعة نفسها. في الحالات الأربع أعلاه يستطيع مقارن مهني كفؤ الوصول إلى القرار نفسه. لاختبار القيمة الإضافية، ثبّت المعلومات والموارد والحقوق، ثم قارن القرار وكلفة الوصول إليه. نجاح الحساب يثبت سلوكه ضمن الافتراضات؛ قياس المنفعة يتطلب شريكًا وبيانات ميدانية.</p>
+<p>البدائل المهنية القائمة تشمل إدارة محفظة المشاريع، التخطيط بالنتائج، تطوير الإجراءات، تقييم الأدلة والسياسات، وإدارة المعرفة. هي خطوط أساس لا خصوم. يضيف المشروع إطاراً مشتركاً يربط الغاية الإنسانية بالحركة والجهة ومواردها، ويتيح اقتراح بدائل من الموجود وإعادة تركيب النتائج والقدرات بين القضايا، بشرط اختبارها.</p>
+<div class="grid"><article class="card"><h3>ما ثبت في النماذج</h3><p>في المقارنات الحسابية الـ102 ضمن البدائل نفسها، تعادل التخطيط الكفؤ مع الأداة في الكلفة ووقت الإنجاز ضمن نطاق المقارنة. القيمة الممكنة في اكتشاف البدائل التي لم تُعرض أصلاً وفي اختبار القبول والنقل والقيود، لا في ادعاء تحسين المجدول دائماً.</p></article><article class="card"><h3>ما لم يثبت بعد</h3><p>في محاكاة مكتبية لست حالات بتسعة وكلاء من عائلة نماذج واحدة، ظهرت أفضلية للوثيقة في حالة وللمخطط في أخرى، ولم تظهر أفضلية في أربع. لا تجربة مستقلة بشرية هنا على الفهم أو التفوق، ولا بيانات أثر حكومي أو اقتصادي ميداني. البروفة تسمح بتفنيد فرضية وتكشف شروطاً قد تطلب تحققاً محلياً. ولا تثبت أن كل مبادرة مجدية أو أن الذكاء الاصطناعي أفضل من الممارس.</p></article></div>
+<h3>كيف يمكن للباحث كشف خطأ في القرار؟</h3>
+<p>مثال إداري افتراضي. وصل رمز «٠١٢» إلى مستلم بصيغة «١٢»، فاقترح المعهد إعادة تدريب المُعِدّ. قبل فتح النسختين سجّل ما تتوقعه عند خطأ الإدخال وعند خطأ الاستيراد. إذا بقي الصفر في المصدر وفُقد عند المستلم، يراجع مسؤول الاستيراد إعداداته. إذا لم تميّز العينة بين السببين، يظل الحكم معلقاً. يعيد المستلم الاختبار عند تغيير الإصدار، ويحتفظ المراجع بمحاولة فاشلة وسببها ويبلّغ المتأثر بالنتيجة.</p>
+<p>يمكن الاستعانة بالذكاء الاصطناعي لتوليد التفسير المنافس. احفظ النص الأصلي وإصدار الفرضية وتاريخ وصول الشاهد، واطلب من مختص مستقل فحص المقياس. تتبّع أين استُعمل الدليل، واسحب الاستناد إليه عند تغيّر شرطه. إذا تعذّر الحسم محلياً، ارفع السؤال المحدد مع بديله وكلفته. <a href="../case-route-12-13.html">طبّق المسار على قضية</a>.</p>
+<p>للمقارنة المهنية المستقلة، ثبّت زمن العمل والبيانات والموارد وحق الاعتراض، وقارن بالممارسة الجيدة القائمة. افحص القرار الذي تغيّر وسبب التغيير، ووقت الوصول، والكلفة والإزاحة والقبول لدى الفئات، وما يمكن لمؤسسة ثانية تكراره. إن كفى القائم نعتمده.</p>
+<p><a href="../index.html#sec-18">أسس الاختبار في الوثيقة</a> · <a href="../observatory/">المرصد</a> · <a href="../innovation/example.html">مقارنة قرار على دليل</a></p>
+</section>
+<section class="section" id="engines">
+<h2>المحركات القابلة للتشغيل للباحث والممارس</h2>
+<p>النماذج التالية أدوات فحص مكتبي مبنية على شروط معلنة. شغّل الأمثلة كما هي ثم غيّر العرض أو الموارد أو الزمن أو قبول المستلم. البرامج لا تحتاج إلى شبكة أو مفتاح خدمة أو مكتبات خارجية. تتطلب Python 3. لا تستعملها لتعيين اختصاص أو لاعتماد حقوق أو لقياس أثر غير مشاهد.</p>
+<div class="actions"><a class="btn" href="engines.zip" download>تنزيل المحركات والأمثلة (ZIP)</a><a class="btn" href="engines/README.txt">دليل التشغيل</a></div>
+<div class="grid">
+<div class="card"><h3>توليد الفرص</h3><p><a href="engines/discover.py">discover.py</a> · <a href="engines/network.json">network.json</a><br>فحص توافق ساعات البحث والمراجعة والتسلّم مع متطلبات كل سؤال.</p></div>
+<div class="card"><h3>التخطيط المشروط</h3><p><a href="engines/plan.py">plan.py</a> · <a href="engines/case.json">case.json</a><br>توليد بدائل في حدود الكلفة والمواعيد واعتماديات الأعمال.</p></div>
+<div class="card"><h3>المحفظة والزمن</h3><p><a href="engines/portfolio.py">portfolio.py</a> · <a href="engines/portfolio.json">portfolio.json</a><br>فحص تزاحم الموارد المشتركة، وتكاليف البدائل وما يتعذر إنجازه معاً.</p></div>
+<div class="card"><h3>تسليم الدليل والرجوع</h3><p><a href="engines/handover.py">handover.py</a> · <a href="engines/receipt.json">receipt.json</a><br>مقارنة قرار بعد قبول دليل بقرار من دونه، مع رفض الضرر لفئة.</p></div>
+<div class="card"><h3>تجديد القدرات</h3><p><a href="engines/renewal.py">renewal.py</a> · <a href="engines/renewal-example.json">renewal-example.json</a><br>تكوين الفرص من عقود القدرات، وفحص المتلقي والموعد والصلاحية والمخرجات الباقية.</p></div>
+<div class="card"><h3>القرارات الزمنية</h3><p><a href="engines/windows.py">windows.py</a><br>تغيير نافذة المورد والتحقق مما يمكن إنجازه قبل فوات الوقت.</p></div>
+</div>
+<p>جرّب أيضاً <a href="engines/renewal-heat.json">مقارنة بدائل الظل في حي افتراضي</a> و<a href="engines/renewal-reuse.json">إعادة استعمال درس سابق لدى مستلمَين</a>. غيّر موافقة أحدهما وانظر ما يحتاج إلى بحث مستقل.</p>
+<p>بعد فك الملف، نفّذ هذه الأوامر من داخل مجلد <code>engines</code>.</p>
+<pre>python discover.py network.json
+python plan.py case.json
+python portfolio.py portfolio.json
+python handover.py receipt.json
+python handover.py receipt.json --disconnect
+python run_renewal.py renewal-example.json
+python run_renewal.py renewal-heat.json
+python run_renewal.py renewal-reuse.json
+python windows.py</pre>
+<details><summary>كيف أتحقق من أن المدخلات تغيّر القرار؟</summary>
+<ul><li>في ملف الشبكة، احذف عرض «مركز ب» من نسخة تجريبية. يختفي المسار الممكن لكلٍّ من السؤالين لغياب المراجعة المستقلة.</li>
+<li>في مثال التسليم، قارن الأمرين مع وصل الدليل وفصله. يتغيّر مسار الرمز «م» من المتابعة إلى المعاينة عند قبول الدليل، ويعود إلى المتابعة عند الفصل.</li>
+<li>في مثال الذاكرة الشفوية، غيّر <code>accepted</code> إلى <code>false</code> في إيصال النشر لدى المكتبة. يتوقف الإرجاع المعرفي العام، وتظل مهمة التعلّم وسؤال البحث ممكنين في التمرين.</li>
+<li>في مثال الدرس السابق، غيّر قبول البلدية إلى <code>true</code>. يظهر مسار ثانٍ لفحص الاستعمال المحلي، ويبقى عدد مسارات تدريب الخلف اثنين.</li></ul></details>
+<p class="muted">مراجع الحركات من <a href="../explore.html">المستكشف العام</a>. تُظهر الأمثلة نتائج مرشحة للفحص لا مصادقة على المدخلات.</p>
+</section>
+<section class="section" id="connections">
+<h2>مسارات المعرفة والعمل في المشروع</h2>
+<div class="grid">
+<div class="card"><h3>التنسيق والقرار العام</h3><p>المسار القصير وعرض القرار، وحدود الرفع إلى المستوى الأعلى، وأثر القرار على من ينتظر.</p><a href="../index.html#sec-sp">المسار القصير</a> · <a href="#decision">عرض القرار</a></div>
+<div class="card"><h3>التخطيط والقدرات</h3><p>الحركات والعلاقات، المفاضلة، موضع التدخل، وحالة الإمكانية لدى صاحبها.</p><a href="../explore.html">المستكشف</a> · <a href="../map.html">الخريطة</a> · <a href="../reading-12-13.html">رحلة فهم 12 و13</a></div>
+<div class="card"><h3>تطوير العمل الإداري</h3><p>اتبع القضية من الحاجة إلى الإجراء والتسليم وصاحب القبول مع حق الرد والرجوع.</p><a href="../case-route-12-13.html">ورقة المسار التطبيقي</a> · <a href="../annex/">الملحق التنفيذي</a></div>
+<div class="card"><h3>ابتكار الذكاء الاصطناعي</h3><p>وجّه البحث لسؤال يغيّر القرار، واقترح تفسيرات منافسة. تحقق من الأصل وصلاحية الاستعمال. لا تمنح الأداة ولاية أو اعتماداً تلقائياً.</p><a href="../innovation/example.html">قيمة المعلومة</a> · <a href="../innovation/timing/index.html">الزمن</a> · <a href="../observatory/">المرصد</a></div>
+</div>
+<ul class="sources"><li><a href="../index.html#sec-12">القسم 12 — الأعمال</a></li><li><a href="../index.html#sec-13">القسم 13 — الجهات</a></li><li><a href="../index.html#sec-18">الاختبار والتعلّم</a></li><li><a href="../references/">المصادر والمراجع</a></li><li><a href="../development/">سجل البناء والتطوير العام</a></li><li><a href="../index.html">العودة إلى الوثيقة الجامعة</a></li></ul>
+</section>
+</main><footer>مشروع الوثيقة الجامعة · الجاهزية الوطنية · تدريب وفحص مكتبي مشروطان بحدود الاستخدام.</footer>
+<script>
+document.getElementById('carrier-cost').addEventListener('change', function () {
+  const cost = Number(this.value);
+  const total = (21 + cost).toLocaleString('ar');
+  const decision = cost === 9 ? 'يستفيد الناقل بوحدة، ويمكن عرض الدورة على الأطراف.' : cost === 10 ? 'يتعادل الناقل. يتوقف العرض وفق شرط استفادة كل طرف.' : 'يخسر الناقل وحدة رغم الوفر الإجمالي. احتفظ ببديله الخارجي.';
+  document.getElementById('exchange-result').textContent = 'المجموع ' + total + '. ' + decision;
+});
+</script></body></html>
+
+END SOURCE
+
+===== 4. فرق Git الأصلي لمدخل الجاهزية =====
+@@ -3,7 +3,7 @@
+ <head>
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta name="description" content="مدخل الجاهزية الوطنية للوثيقة الجامعة: عرض القرار، مختبر الفرص، أدوات الفحص والبدء المشروط.">
+-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
++<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-yiw9Aiw3Qe5lRxMo4SS+CRLch8ae5ArH81HtIRiLyvI='; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+ <title>الجاهزية الوطنية | مشروع الوثيقة الجامعة</title>
+ <style>
+ *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:18px}body{margin:0;background:#f6f3eb;color:#224041;font:17px/1.85 Tahoma,Arial,sans-serif}a{color:#0b4f5c;text-underline-offset:4px}a:focus-visible,summary:focus-visible{outline:3px solid #b18026;outline-offset:3px}header{background:#0b4f5c;color:#fff;padding:14px max(16px,calc((100vw - 1060px)/2))}header a{color:#f5dc9e;text-decoration:none;font-weight:bold}header nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}main,footer{max-width:1120px;margin:auto;padding:20px 30px}.hero{background:#0a4546;color:#fffcf4;border-radius:20px;padding:clamp(23px,5vw,50px);margin-bottom:20px}.hero h1{font-size:clamp(32px,5vw,52px);line-height:1.3;margin:10px 0}.hero p{max-width:77ch;margin:12px 0}.hero .eyebrow{color:#f1d395}.hero a{color:#fff}.hero .btn.primary{background:#efd191;color:#173b3d}.actions{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 4px}.btn{display:inline-flex;align-items:center;padding:10px 14px;min-height:44px;border:1px solid #93b4b1;border-radius:8px;text-decoration:none;font-weight:bold;background:#fff}.hero .btn{background:transparent}.section{scroll-margin:20px 0;background:#fff;border:1px solid #d6ddd4;border-radius:14px;margin:20px 0;padding:clamp(16px,3vw,30px)}h2{font-size:clamp(24px,3vw,31px);color:#0a4546;margin:0 0 12px;line-height:1.4}h3{font-size:19px;color:#0a4546;margin:8px 0}p{margin:10px 0}.lead{font-size:19px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin:15px 0}.card{padding:16px;background:#f8f8f2;border:1px solid #d7dfd8;border-radius:10px;overflow-wrap:anywhere}.card h3{margin-top:0}.note{border-inline-start:4px solid #b98e42;background:#fcf4de;padding:13px;border-radius:6px;color:#543d18}.flow{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.flow span{padding:8px 12px;background:#e4efea;border-radius:6px;font-weight:bold}.step{border-top:1px solid #d6ddd4;padding:12px 0}.step:first-of-type{border-top:0}ul,ol{padding-inline-start:25px}li{margin:7px 0}.sources{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 15px;list-style:none;padding:0}.sources a{display:block;border-bottom:1px solid #d7dfd8;padding:8px 2px}.muted{color:#566965}code{direction:ltr;unicode-bidi:isolate;overflow-wrap:anywhere}pre{direction:ltr;text-align:left;background:#eaf1ec;border-radius:8px;padding:13px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px}details{border-top:1px solid #d3ddd4;padding:10px 0}summary{cursor:pointer;color:#0a4546;font-weight:bold}footer{font-size:14px;color:#526461}@media(max-width:680px){main,footer{padding:12px}.grid,.sources{grid-template-columns:1fr}.actions .btn{flex:auto;justify-content:center}.hero{border-radius:12px}.hero h1{font-size:31px}.section{margin:14px 0}.flow{gap:4px}.flow span{font-size:15px}header nav{font-size:15px}}@media print{header,.actions,footer{display:none}.section,.hero{background:white;color:black;border:0;padding:0}.card{break-inside:avoid}body{background:white}}
+@@ -17,7 +17,7 @@
+ <h1 id="title">الجاهزية الوطنية</h1>
+ <p class="lead">دولة تتعلّم، ومجتمع تتسع قدرته. كيف تتحول المعرفة والطاقات المتفرقة إلى فرص وقرارات قابلة للفحص، ثم إلى قدرة جديدة تبقى لدى المؤسسات والمجتمع؟</p>
+ <p>ابدأ بسؤال يغيّر قراراً. بدّل عرضاً أو اسحب مورداً في المختبر، ثم احفظ ما توصلت إليه في ورقة قرار.</p>
+-<div class="actions"><a class="btn primary" href="#decision">عرض القرار في خمس دقائق</a><a class="btn" href="lab.html">جرّب تركيب فرصة</a><a class="btn" href="#start">كيف نبدأ؟</a><a class="btn" href="#engines">المحركات والنماذج</a></div>
++<div class="actions"><a class="btn primary" href="#decision">عرض القرار في خمس دقائق</a><a class="btn" href="lab.html">جرّب تركيب فرصة</a><a class="btn" href="institutional.html">جرّب القدرات المؤسسية الست</a><a class="btn" href="#start">كيف نبدأ؟</a><a class="btn" href="#engines">المحركات والنماذج</a></div>
+ </section>
+ <section class="section" id="decision">
+ <h2>عرض القرار في خمس دقائق</h2>
+@@ -40,7 +40,10 @@ <h3>ماذا يمكن أن نفعل غداً؟</h3>
+ <div class="actions"><a class="btn" href="lab.html">اختبر بنفسك</a><a class="btn" href="../case-route-12-13.html">تتبّع قضية إلى قرار</a></div>
+ </section>
+ <section class="section" id="use">
+-<h2>من الفهم إلى الاستخدام</h2>
++<h2>من الفهم إلى الاستخدام</h2><h3>أي قرار يتغيّر إذا سقط شرط واحد؟</h3><p>اختر حالة، وتوقّع القرار قبل فتحها. قارن جوابك بما يصل إليه فريق مهني يملك المعلومات نفسها.</p><details><summary>هل نطلب عينة من مورد جديد؟</summary><p>بتحديد وظيفة الوصلة يمكن لورشتين مختلفتين اقتراح عينة. تحتاجان موعد الفحص نفسه. كلفة التعريف والفحص وإعداد العرض ٧ وحدات من سقف ٨. عند إضافة وحدتين للتنسيق يتوقف العرض. يلزم قبول الممول ثم نجاح العينة ثم قبول المشتري؛ اجتياز خطوة لا يحجز الموعد التالي.</p></details>
++<details><summary>هل تُفيد دورة التبادل أطرافها الأربعة؟</summary><p>تتبادل معصرة وفرن وورشة وناقل مواد وطاقة وصيانة ونقلًا. كلفتهم الإجمالية ٣٠ مقابل ٣٥ خارج التبادل. عند ٣١ يتعادل الناقل، وعند ٣٢ يخسر رغم الوفر الإجمالي. اسأله عن قبوله وافحص بديله قبل اعتماد العرض.</p></details>
++<details><summary>متى ننقل خبرة الرفض إلى الخلف؟</summary><p>أصاب الخلف في حالتين من ثلاث بدل حالة واحدة، لكن الفئة الثانية فقدت إصابتها الوحيدة. أبقِ الدليل السابق. افحص إذن مشاركة السبب وإصدار الدليل، وأوقف استعمال القرينة عند سحب الإذن. جرّب القرار في تبويب تأهيل القيادات.</p></details><details><summary>اختبر أثر كلفة النقل على قرار التبادل</summary><p>الكلفة الخارجية للناقل ١٠، وللأطراف الأربعة ٣٥. تبقى كلفة الأطراف الثلاثة الأخرى ٢١. غيّر كلفة الناقل واقرأ القرار وفق شرط استفادة كل طرف.</p><label for="carrier-cost">كلفة الناقل داخل الدورة</label> <select id="carrier-cost"><option value="9">٩</option><option value="10">١٠</option><option value="11">١١</option></select><p><output id="exchange-result" for="carrier-cost" aria-live="polite">المجموع ٣٠. يستفيد الناقل بوحدة، ويمكن عرض الدورة على الأطراف.</output></p></details>
++<details><summary>هل نغيّر الموعد أم نطلب إثباتًا جديدًا؟</summary><p>كلفة تجربة موعد بديل وحدتان، وفحص إثبات مهني طوعي ثلاث. عند غياب المراجع أو سحب الإذن يبقى تعديل الموعد ممكنًا. لا تُستنتج من الغياب حاجة إلى الائتمان أو موافقة على مشاركة البيانات.</p></details><a class="btn" href="institutional.html">جرّب القدرات المؤسسية الست</a>
+ <details><summary>ماذا نفعل بعرض خبرة لم يطلبه أحد؟</summary>
+ <p>يعرض محرّر وقتاً مبكراً لتنسيق مادة عامة، بينما ينتظر العمل فحصاً مهنياً. اسأل المختص عمّا يشغل موعده. إن كانت مطابقة أمثلة يستطيع فريق الإعداد المؤهل إنجازها، وكان التنسيق يشغل ذلك الفريق، فقد ظهر بديل. يتولى المحرّر التنسيق، ويطابق الفريق الأمثلة، ويتفرغ المختص للفحص ويبقى الحكم له. تحقق من وقت كل تسليم وقبول المستلم والكلفة على الطرف الذي انتقل إليه العبء. إذا كان للمختص وقت كافٍ أو فات موعد وصول المادة، يسقط مبرر النقل.</p>
+ <p>اختبر انتقال القدرة بسؤال فريق ثانٍ عن عرض مختلف. هل يكتشف بنفسه عملاً يمكن نقله ويعرف متى يرفض النقل؟ احفظ السبب مع القرار.</p></details>
+@@ -54,7 +57,7 @@ <h2>من الفهم إلى الاستخدام</h2>
+ <p class="note">مختبر المتصفح يعمل على هذه الصفحة دون خادم إدخال أو تخزين دائم. استخدم مدخلات افتراضية فقط، واحفظ الورقة النصية إن شئت. الملفات الواقعية تبقى في سجلات أصحابها المأذونة.</p>
+ </section>
+ <section class="section" id="start">
+-<h2>من يقرر ومن يعمل عند التفويض؟</h2>
++<h2>من يقرر ومن يعمل عند التفويض؟</h2><p>للتخطيط، افحص الموعد وصافي السعة قبل اقتراح استثمار. وللأمانة العامة، افحص سند التفويض قبل ترتيب عمل جهتين. وللتنمية الإدارية، افصل عطل الإجراء عن الحاجة إلى تدريب، وافحص النص النافذ وطريق الاعتراض. يتيح <a href="institutional.html">تدريب القرار المؤسسي</a> تجربة هذه الحدود. يبقى الشراء وتعيين الولاية وقياس أثر التدريب عند أصحابها.</p>
+ <p>في الحالة السورية يُختار موضع فحص بحسب الولاية الفعلية والطلب والموارد والإتاحة والواقع المحلي، لا بحسب مثال قطاعي ثابت. تُراجع القواعد النافذة مع أصحاب الاختصاص قبل أي إجراء مؤثر، ويُسمع من لم يصل إلى الخدمة. يُستخدم القائم من سجلات وجهات وأدوات متى كفى.</p>
+ <h3>اختر سؤال البدء مع الشريك</h3>
+ <details><summary>قضية مشتركة بين الجهات — لماذا انقطع مسار متعلّم إلى العمل؟</summary>
+@@ -75,7 +78,7 @@ <h3>اختر سؤال البدء مع الشريك</h3>
+ <p><a class="btn" href="lab.html#record">فتح ورقة القرار القابلة للحفظ</a></p>
+ </section>
+ <section class="section" id="value">
+-<h2>القيمة المضافة وحدود الدليل</h2>
++<h2>القيمة المضافة وحدود الدليل</h2><p>يمكن فحص الإضافة في ثلاثة مواضع: قبول خبرة في سياق جديد، وإيقاف تحديث يضر فئة، واكتشاف تزاحم عملين على السعة نفسها. في الحالات الأربع أعلاه يستطيع مقارن مهني كفؤ الوصول إلى القرار نفسه. لاختبار القيمة الإضافية، ثبّت المعلومات والموارد والحقوق، ثم قارن القرار وكلفة الوصول إليه. نجاح الحساب يثبت سلوكه ضمن الافتراضات؛ قياس المنفعة يتطلب شريكًا وبيانات ميدانية.</p>
+ <p>البدائل المهنية القائمة تشمل إدارة محفظة المشاريع، التخطيط بالنتائج، تطوير الإجراءات، تقييم الأدلة والسياسات، وإدارة المعرفة. هي خطوط أساس لا خصوم. يضيف المشروع إطاراً مشتركاً يربط الغاية الإنسانية بالحركة والجهة ومواردها، ويتيح اقتراح بدائل من الموجود وإعادة تركيب النتائج والقدرات بين القضايا، بشرط اختبارها.</p>
+ <div class="grid"><article class="card"><h3>ما ثبت في النماذج</h3><p>في المقارنات الحسابية الـ102 ضمن البدائل نفسها، تعادل التخطيط الكفؤ مع الأداة في الكلفة ووقت الإنجاز ضمن نطاق المقارنة. القيمة الممكنة في اكتشاف البدائل التي لم تُعرض أصلاً وفي اختبار القبول والنقل والقيود، لا في ادعاء تحسين المجدول دائماً.</p></article><article class="card"><h3>ما لم يثبت بعد</h3><p>في محاكاة مكتبية لست حالات بتسعة وكلاء من عائلة نماذج واحدة، ظهرت أفضلية للوثيقة في حالة وللمخطط في أخرى، ولم تظهر أفضلية في أربع. لا تجربة مستقلة بشرية هنا على الفهم أو التفوق، ولا بيانات أثر حكومي أو اقتصادي ميداني. البروفة تسمح بتفنيد فرضية وتكشف شروطاً قد تطلب تحققاً محلياً. ولا تثبت أن كل مبادرة مجدية أو أن الذكاء الاصطناعي أفضل من الممارس.</p></article></div>
+ <h3>كيف يمكن للباحث كشف خطأ في القرار؟</h3>
+@@ -125,4 +128,11 @@ <h2>مسارات المعرفة والعمل في المشروع</h2>
+ <ul class="sources"><li><a href="../index.html#sec-12">القسم 12 — الأعمال</a></li><li><a href="../index.html#sec-13">القسم 13 — الجهات</a></li><li><a href="../index.html#sec-18">الاختبار والتعلّم</a></li><li><a href="../references/">المصادر والمراجع</a></li><li><a href="../development/">سجل البناء والتطوير العام</a></li><li><a href="../index.html">العودة إلى الوثيقة الجامعة</a></li></ul>
+ </section>
+ </main><footer>مشروع الوثيقة الجامعة · الجاهزية الوطنية · تدريب وفحص مكتبي مشروطان بحدود الاستخدام.</footer>
+-</body></html>
++<script>
++document.getElementById('carrier-cost').addEventListener('change', function () {
++  const cost = Number(this.value);
++  const total = (21 + cost).toLocaleString('ar');
++  const decision = cost === 9 ? 'يستفيد الناقل بوحدة، ويمكن عرض الدورة على الأطراف.' : cost === 10 ? 'يتعادل الناقل. يتوقف العرض وفق شرط استفادة كل طرف.' : 'يخسر الناقل وحدة رغم الوفر الإجمالي. احتفظ ببديله الخارجي.';
++  document.getElementById('exchange-result').textContent = 'المجموع ' + total + '. ' + decision;
++});
++</script></body></html>
+
+===== 5. فرق Git الأصلي للمستكشف references/guide.js =====
+Git blob الجديد: ba2fd9d489285727589fbbfb8bd3b260fe7d1ac1
+https://github.com/LDSH-dksdl/wathiqa/blob/4a7fc540b080e4e3208cd4990c449e89741cc023/references/guide.js
+@@ -250,15 +250,38 @@
+       default: return false;
+     }
+   }
+-  function score(e, q, words) {
++  /* مرادفات قطاعية وإجرائية (W24 Candidate Fix): تربط عبارات الجهات الحكومية بمداخل الفهرس المعتمدة */
++  var SECTOR_SYNONYMS = {
++    'توظيف الخريجين': ['move-خ6', 'move-خ7', 'move-خ8', 'move-ف5', 'move-ف7', 'move-س1', 'move-س2', 'move-س4', 'move-س5', 'actor-Z', 'path-مس03'],
++    'تشغيل الشباب': ['move-خ6', 'move-ف5', 'move-ف7', 'actor-Z', 'path-مس03'],
++    'النافذه الواحده': ['move-ف15', 'move-خ26', 'move-د2', 'move-د3', 'move-د4'],
++    'تحويل الشكاوي': ['move-ش21', 'move-ش22', 'move-د4', 'move-ش14', 'move-خ17'],
++    'هدر التدريب': ['move-ف2', 'move-ف5', 'move-ف6', 'move-ت3', 'actor-T', 'path-مس05'],
++    'تحديد المواعيد': ['move-خ28', 'move-ف22', 'move-غ23', 'move-ش14', 'move-خ27'],
++    'الرقابه البشريه': ['move-ش24', 'move-ش25', 'move-ش30', 'move-ب3', 'move-ب5']
++  };
++  function collectSynonyms(q) {
++    var syn = {};
++    if (!q) return syn;
++    Object.keys(SECTOR_SYNONYMS).forEach(function (phrase) {
++      if (q.indexOf(phrase) > -1 || (phrase.indexOf(q) > -1 && q.length >= 5)) {
++        SECTOR_SYNONYMS[phrase].forEach(function (id) { syn[id] = 1; });
++      }
++    });
++    return syn;
++  }
++  function score(e, q, words, syn) {
+     if (!q) return 1;
+     if (e.cn === q) return 1000;
+-    var s = 0;
++    var s = 0, matchedSyn = false;
++    if (syn && syn[e.id]) { s += 450; matchedSyn = true; }
++    if (syn && e.k === 'work' && e.rel && Array.isArray(e.rel.mv) && e.rel.mv.some(function (m) { return syn['move-' + m]; })) { s += 150; matchedSyn = true; }
++    if (syn && e.k === 'trace' && e.rel && e.rel.mv && syn['move-' + e.rel.mv]) { s += 150; matchedSyn = true; }
+     if (e.cn.indexOf(q) === 0) s += 200;
+     if (e.n.indexOf(q) > -1) s += 100;
+     var all = true;
+     words.forEach(function (w) { if (e.h.indexOf(w) < 0) all = false; else s += e.n.indexOf(w) > -1 ? 10 : 2; });
+-    if (!all) return 0;
++    if (!all && !matchedSyn) return 0;
+     return s || 1;
+   }
+   /* «ص20» صفحة من الوثيقة، و«ملف 3» أو «ملف-3» ملف من سجل البناء: اختصاران يعرفهما القارئ من الكتاب */
+@@ -269,12 +292,13 @@
+   }
+   function filtered(ignoreType) {
+     var al = alias(norm(S.q).slice(0, 120)), q = al.q, words = q.split(/[^\p{L}\p{N}-]+/u).filter(Boolean);
++    var syn = al.k ? {} : collectSynonyms(q);
+     var out = [];
+     ENT.forEach(function (e) {
+       if (al.k && (e.k !== al.k || e.cn !== q)) return;
+       if (!ignoreType && S.t && e.k !== S.t) return;
+       if (!passFacets(e)) return;
+-      var s = score(e, q, words); if (s > 0) out.push([s, e]);
++      var s = score(e, q, words, syn); if (s > 0) out.push([s, e]);
+     });
+     if (q) out.sort(function (a, b) { return b[0] - a[0] || a[1].i - b[1].i; });
+     return out.map(function (x) { return x[1]; });
+
+===== نهاية الحزمة =====
