@@ -1,0 +1,1721 @@
+حزمة 03 — الابتكار والجاهزية الوطنية
+المصدر المثبت: https://github.com/LDSH-dksdl/wathiqa-gemini-public/tree/e83a237ee867282ce8c17b1196010b2893827b36
+النص والشيفرة وبيانات الحالات كما وردت في اللقطة العامة؛ لا تدعي هذه الحزمة تشغيلًا جديدًا أو نتائج ميدانية. افصل الأمثلة الافتراضية عن الواقع.
+
+
+========== public-snapshot/innovation/Protocol.md | Git blob 381d59d0144a790394641b3e35e96d988b6adfd1 ==========
+# اختبار اختيار التدخل بعد التحقق
+
+## المقترح وحدوده
+في انتقال المتعلم إلى العمل قد يكون القيد الاعتراف بمهارته أو الوصول إلى فرصة مناسبة. نقارن قرارًا مباشرًا بسياسة تتحقق أولًا ثم تختار. هذا تركيب تطبيقي لأسلوب قيمة المعلومات المعروف. لا ندعي ابتكار نظرية جديدة أو إثبات تفوقها. وقد يجتمع القيدان، أو تكون الأجور أو النقل أو الرعاية أو التمييز هي القيود الفعلية. عندئذ لا يصلح المثال ذو الحالتين لاتخاذ القرار.
+
+## مقارنة البدائل
+يميز إطار القدرات بين الموارد والفرص الفعلية والنتائج. يصف الاعتراف بالتعلم السابق وسيلة محتملة لتقليل عوائق الاعتماد. وتقدم قيمة المعلومات طريقة لمقارنة فائدة التحقق بكلفته. يضيف المقترح ربط الاختيار بصاحب الصلاحية وحق الرفض والقياس من نقطة الأهلية. هذه صياغة تطبيقية مقترحة للوثيقة، ولم يثبت تفوقها على البدائل في الميدان. قد يكفي قرار مباشر أو إصلاح منفرد، وقد يلزم تدخل مركب أو الامتناع عن التدخل.
+
+## تشغيل المثال
+شغّل من هذا المجلد `python3 innovation_model.py --test`. غيّر `--prior` لاحتمال قيد الاعتراف و`--accuracy` لدقة الإشارة المتماثلة و`--delay` لخسارة التأخير بوحدة النتائج و`--budget` للموارد. قيم المثال مفترضة. كلفة التدخل 8 وحدات وكلفة الفحص 2. يعطي كل تدخل 14 نتيجة إضافية إذا أصاب القيد و2 إذا أخطأه. لا يجوز الجمع بين التدخلين في المثال، ولا تمنح الموارد المتبقية قيمة أخرى. لا يقيس البرنامج أثرًا واقعيًا.
+
+عند احتمال متساوٍ ودقة 80% تكون قيمة القرار الثابت 8، وقيمة القرار بعد الفحص 11.6 قبل التأخير و10.6 بعده إن بلغت خسارته نتيجة واحدة. عند دقة 55% تصبح القيمة بعد التأخير 7.6. وعند احتمال 90% لقيد الاعتراف، يظل التدخل نفسه مفضلًا بعد الإشارتين وتبلغ القيمة قبل التأخير 12.8. ميزانية 8 لا تكفي للفحص والتدخل معًا. في الحالة المتوازنة ومع خسارة تأخير 1، يتفوق الفحص إذا تجاوزت الدقة 7/12 ضمن المجال من 0.5 إلى 1 وافتراضات المثال. لا يعامل حد الدقة هذا معيارًا عامًا.
+
+## اختبار ميداني مقترح
+1. عرّف الفئة المؤهلة والنتيجة المرغوبة معها، مثل فرصة عمل ملائمة يختارها الشخص ويستمر فيها بعد 90 يومًا. سجّل الإتاحة والاختيار والاستمرار والكلفة كلًا على حدة. احفظ حق الرفض والاعتراض والخصوصية. لا تؤخر حقًا عاجلًا.
+2. اجمع خط أساس من سجلات الاعتراف والفرص ومقابلات المشاركين، وافحص النقل والرعاية والقواعد والتمييز. حدد صاحب الصلاحية والتمويل والقيود القانونية قبل اختيار تدخل. إن جهل القيد أو تعذر الفحص فلا تفترض أن السبب معلوم.
+3. سجّل مسبقًا سياستين قابلتين للتنفيذ ضمن الميزانية نفسها، وتكلفة الفحص والتأخير، ونقطة المراجعة. قارن بينهما عشوائيًا على مستوى الوحدات أو الأفراد بحسب احتمال انتقال الأثر. إذا تعذرت العشوائية، وثّق المقارنة والاختلافات المسبقة وحدود نسبة الأثر.
+4. حدّد حجم العينة بعد تقدير معدل الأساس وأصغر فرق ذي قيمة والتكتل والفقد. سجّل جميع المؤهلين في المجموعتين، لا المعينين وحدهم. أعلن المفقود وحدود النتائج عند اختلاف افتراضات الفقد، وافصل من اختار مسارًا آخر عن من تعذرت متابعته.
+5. أوقف أو عدّل عند ضرر أو انتهاك أو تأخير غير مقبول وفق صلاحية معلنة. قارن النفع والأعباء وتوزيعهما واستمرار النتيجة. لا تعمم خارج السياق قبل اختبار النقل.
+
+## المصادر وحدودها
+- [ISPOR، Rothery وآخرون، 2020](https://www.ispor.org/heor-resources/good-practices/article/value-of-information-analytical-methods-report-2) يعرض طرق قيمة المعلومات في قرارات الصحة. نقل الطريقة هنا اقتراح يحتاج معايرة.
+- [Meghnagi وTuccio، OECD، 2022](https://doi.org/10.1787/2d9fb06a-en) يصف أنظمة الاعتراف بالتعلم السابق من بحث مكتبي ومقابلات. لا يثبت أثر التدخل المقترح.
+- [Chakravorty وآخرون، 2024](https://doi.org/10.1016/j.jdeveco.2024.103273) اختبروا معلومات عن الوظائف في برنامج تدريب هندي. تشير الدراسة إلى احتمال تغير اختيار المتدربين، ولذلك لا تكفي مقارنة الاستمرار بين المعينين وحدهم لتقييم النفع لكل المؤهلين.
+- [مركز تحليل الإقصاء الاجتماعي في كلية لندن للاقتصاد وأوكسفام، إطار عدم المساواة متعدد الأبعاد، نسخة مستضافة لدى الأمم المتحدة](https://www.un.org/development/desa/dspd/wp-content/uploads/sites/22/2018/09/Final-Multidimensional-Inequality-Framework-110918.pdf) يعرض التمييز بين الموارد والفرص الفعلية والنتائج. لا يحسم هذا الإطار اختيار أوزان القيم أو مشروعية القيود.
+
+
+
+========== public-snapshot/innovation/innovation_model.py | Git blob 02b49db503d81d95a6f39de254f8dffb74a1704b ==========
+"""Illustrative value of diagnostic information. All gains and costs are hypothetical."""
+import argparse, json, math
+
+def solve(prior=0.5, accuracy=0.8, delay=1.0, budget=10):
+    if not (0 <= prior <= 1 and 0 <= accuracy <= 1 and delay >= 0 and budget >= 0):
+        raise ValueError("Invalid input")
+    # States R and A denote the binding recognition or access constraint.
+    # Actions R and A each cost 8; gains are incremental people reaching outcome.
+    states = ("R", "A")
+    actions = ("none", "R", "A")
+    gain = {"none": (0, 0), "R": (14, 2), "A": (2, 14)}
+    cost = {"none": 0, "R": 8, "A": 8}
+    weights = (prior, 1-prior)
+    def value(action, weights):
+        return sum(w*g for w,g in zip(weights,gain[action]))
+    feasible = [a for a in actions if cost[a] <= budget]
+    fixed = max(feasible, key=lambda a: value(a,weights))
+    fixed_value = value(fixed,weights)
+    out = {"fixed_action":fixed, "fixed_value":fixed_value,
+           "diagnostic_available":budget >= 2, "diagnostic_policy":[],
+           "diagnostic_net":None, "preferred":"fixed"}
+    if budget < 2:
+        return out
+    possible = [a for a in actions if cost[a]+2 <= budget]
+    gross = 0.0
+    for j,signal in enumerate(states):
+        joint = [weights[i]*(accuracy if i==j else 1-accuracy) for i in range(2)]
+        prob = sum(joint)
+        if prob == 0:
+            continue
+        posterior = [x/prob for x in joint]
+        action = max(possible, key=lambda a:value(a,posterior))
+        gross += prob*value(action,posterior)
+        out["diagnostic_policy"].append({"signal":signal, "probability":prob,
+                                          "posterior_R":posterior[0], "action":action})
+    out["diagnostic_gross"] = gross
+    out["diagnostic_net"] = gross-delay
+    out["preferred"] = "diagnostic" if gross-delay > fixed_value+1e-9 else "fixed"
+    return out
+
+def tests():
+    assert math.isclose(solve()["diagnostic_gross"], 11.6)
+    assert math.isclose(solve()["fixed_value"], 8)
+    assert math.isclose(solve()["diagnostic_net"], 10.6)
+    assert solve(accuracy=.55)["preferred"] == "fixed"
+    assert solve(prior=.9)["preferred"] == "fixed"
+    assert solve(budget=8)["preferred"] == "fixed"
+    assert solve(budget=1)["fixed_value"] == 0
+    assert solve(accuracy=.5)["preferred"] == "fixed"
+    assert math.isclose(solve(accuracy=1,delay=0)["diagnostic_gross"],14)
+    for p in (0,.1,.5,.9,1):
+        for q in (0,.25,.5,.75,1):
+            r=solve(p,q,0,10)
+            assert r["diagnostic_gross"] <= 14+1e-9
+            assert r["diagnostic_gross"] >= r["fixed_value"]-1e-9
+    return True
+
+if __name__ == "__main__":
+    p=argparse.ArgumentParser()
+    p.add_argument("--prior",type=float,default=.5)
+    p.add_argument("--accuracy",type=float,default=.8)
+    p.add_argument("--delay",type=float,default=1)
+    p.add_argument("--budget",type=float,default=10)
+    p.add_argument("--test",action="store_true")
+    a=p.parse_args()
+    if a.test: tests()
+    print(json.dumps(solve(a.prior,a.accuracy,a.delay,a.budget),ensure_ascii=False,indent=2))
+
+
+
+========== public-snapshot/innovation/verify_innovation.py | Git blob 251d30cea3295bf29212d8703906d4e31c0fae30 ==========
+from pathlib import Path
+import re,json,subprocess,math,sys
+from innovation_model import solve,tests
+root=Path(__file__).resolve().parents[1] if Path(__file__).parent.name=='innovation' else Path('unified-innovation')
+s=(root/'index.html').read_text()
+base=Path('unified-base/index.html').read_text() if Path('unified-base/index.html').exists() else None
+for tpl in ['tpl-end','tpl-ip']:
+ a=s.index('<template id="'+tpl+'">');b=s.index('</template>',a);seg=s[a:b]
+ assert seg.count('data-innovation=')==2
+ assert seg.count('href="innovation/example.html"')==1
+ assert len(set(re.findall(r'data-(?:source-)?sec="sec-(\d+)"',seg)))==21
+ if base:
+  x=base.index('<template id="'+tpl+'">');y=base.index('</template>',x);old=base[x:y]
+  for token in ['<table','<div class="page',' id="']:
+   assert seg.count(token)==old.count(token),(tpl,token)
+ print(tpl,'21 sections, 2 additions')
+m=re.search(r'<script id="wq-kb-data" type="application/json">([\s\S]*?)</script>',s)
+assert len(json.loads(m[1]))==21
+assert tests()
+example=(root/'innovation/example.html').read_text()
+js=re.search(r'<script>([\s\S]*?)</script>',example)[1].split('const labels=')[0]
+cases=[(p,q,d,b) for p in (0,.2,.5,.9,1) for q in (0,.3,.5,.8,1) for d in (0,1,5) for b in (0,2,8,10,16)]
+program=js+'\nconst cases='+json.dumps(cases)+';console.log(JSON.stringify(cases.map(c=>solve(...c))));'
+results=json.loads(subprocess.check_output(['node','-e',program],text=True))
+for c,j in zip(cases,results):
+ r=solve(*c)
+ assert math.isclose(r['fixed_value'],j['value'],abs_tol=1e-8),(c,r,j)
+ if r['diagnostic_net'] is None: assert j['net'] is None
+ else: assert math.isclose(r['diagnostic_net'],j['net'],abs_tol=1e-8),(c,r,j)
+ assert (r['preferred']=='diagnostic')==j['prefer'],(c,r,j)
+print(len(cases),'Python/JavaScript scenarios agree')
+
+
+
+========== public-snapshot/innovation/timing/model.py | Git blob f29a02665415fd2158d15e2a9e3b270f6cb5388c ==========
+"""Illustrative allocation with explicit arrival times. No real-world estimates."""
+from itertools import product
+SCENARIOS = ((0, 0), (10, 5), (20, 10))
+
+def plans():
+    def walk(prefix, budget):
+        if len(prefix) == 4:
+            yield tuple(prefix)
+            return
+        t = len(prefix)
+        for u in range(1 if t == 3 else 7):
+            for v in range(5):
+                c = 2*u + 3*v
+                if c <= 12 and c <= budget:
+                    yield from walk(prefix + [(u, v)], budget-c)
+    return walk([], 30)
+
+def evaluate(plan, scenario, corrected=True):
+    d, r = scenario
+    k, a, pending_u, pending_v = 40, 25, [0, 0], [0]
+    rows = []
+    for u, v in plan:
+        if corrected:
+            k = k*(100-d)//100 + pending_u.pop(0)
+            a = a*(100-r)//100 + pending_v.pop(0)
+            pending_u.append(u)
+            pending_v.append(v)
+        else:
+            k = k*(100-d)//100 + pending_u[-1]
+            a = a*(100-r)//100 + v
+            pending_u = [u]
+        rows.append((k, a, min(k, a)))
+    return sum(row[2] for row in rows), sum(2*u+3*v for u,v in plan), rows
+
+def select(all_plans, scenarios, robust, corrected=True):
+    def rank(p):
+        values = [evaluate(p, s, corrected)[0] for s in scenarios]
+        cost = sum(2*u+3*v for u,v in p)
+        return (min(values) if robust else sum(values), -cost)
+    p = max(all_plans, key=rank)
+    return p, [evaluate(p, s, corrected)[0] for s in SCENARIOS], sum(2*u+3*v for u,v in p)
+
+def test():
+    ps = list(plans())
+    assert len(ps) == 19647, len(ps)
+    assert evaluate(((0,4),(0,0),(0,0),(0,0)), (0,0))[2][:2] == [(40,25,25),(40,29,29)]
+    assert evaluate(((1,0),(0,0),(0,0),(0,0)), (0,0))[2][:3] == [(40,25,25),(40,25,25),(41,25,25)]
+    for corrected, expected in [(False, ([130,110,88],[124,104,93])), (True, ([120,100,81],[114,94,85]))]:
+        nominal = select(ps, [SCENARIOS[1]], False, corrected)
+        robust = select(ps, SCENARIOS, True, corrected)
+        assert (nominal[1], robust[1]) == expected, (nominal,robust)
+        print("corrected" if corrected else "original timing", "nominal", nominal, "robust", robust)
+    print("19,647 plans; timing and comparison checks passed")
+
+if __name__ == "__main__":
+    test()
+
+
+
+========== public-snapshot/innovation/timing/complements.py | Git blob 2b1d59ca67b626b93303d8cf147bbb9579f4c2a8 ==========
+"""Illustrative independent allocation and support examples, not field estimates."""
+def allocation(budget, training=2, access=3, mandatory=4):
+    best = None
+    for x in range(11):
+        for y in range(mandatory, 41):
+            for z in range(31):
+                cost = training*x + access*y + (training+access)*z
+                if cost > budget:
+                    continue
+                candidate = (x+y+z, -cost, x, y, z)
+                if best is None or candidate[:2] > best[:2]:
+                    best = candidate
+    return None if best is None else (best[0], -best[1], *best[2:])
+
+def support(u, s, efficiency=1, periods=5):
+    k, total = 20, 0
+    for t in range(periods):
+        U, S = (u, s) if t < 3 else (0, 0)
+        total += min(50, k+S)
+        k = 90*k//100 + int(efficiency*U)
+    return total, k
+
+if __name__ == "__main__":
+    assert [allocation(b)[0] for b in (20,30,50,160)] == [8,13,20,54]
+    assert allocation(30,access=1)[0] == 30
+    assert [support(0,20,periods=t)[0] for t in (3,4,5)] == [114,128,140]
+    assert [support(5,10,periods=t)[0] for t in (3,4,5)] == [98,125,149]
+    assert support(5,10,0)[0] == 110
+    assert support(5,10,0.5)[0] == 128
+    print("Allocation and support examples passed")
+
+
+
+========== public-snapshot/national-readiness/engines/README.txt | Git blob 674eb0a244ce63d7a753dad3ca3f2e8c0e747e48 ==========
+مختبر الجاهزية الوطنية — مشروع الوثيقة الجامعة
+
+فك الضغط مع الحفاظ على المجلدات. يحتاج التجديد إلى moves.csv بجانب مجلد engines.
+من داخل engines شغّل باستخدام Python 3 حديث ومكتبته القياسية فقط.
+
+python discover.py network.json
+python plan.py case.json
+python portfolio.py portfolio.json
+python windows.py
+python handover.py receipt.json
+python handover.py receipt.json --disconnect
+python run_renewal.py renewal-example.json
+python run_renewal.py renewal-heat.json
+python run_renewal.py renewal-reuse.json
+
+كل الوقائع والأدوار والأوقات والوحدات افتراضية. احتفظ بنسخة من المثال قبل تعديل المدخلات.
+في network.json اسحب عرض المراجعة وافحص الفرص المتبقية. اكتشاف مسار لا يعني حجز المورد.
+في case.json وportfolio.json غيّر سقف المورد أو موعد توفره. افحص الجدول والكلفة والأعمال المتعذرة.
+في windows.py قارن ترتيب التصنيع والتعلم باختلاف خانات المحطة.
+في receipt.json غيّر القبول أو الصلاحية وقارن بالمسار المفصول عن الدليل. افحص مآل كل فئة على حدة.
+في renewal-example.json اسحب قبول النشر من المكتبة وشاهد ما يبقى للتعلّم والبحث.
+في renewal-heat.json اختبر أثر غياب أحد الموارد على إمكان فحص البدائل.
+الفحص محدود بالبدائل والشروط المصرح بها وحجم الأمثلة الصغيرة. لا يُدخل أحد بيانات حقيقية أو شخصية.
+تقدير الاختصاص والحق والقبول والتكافؤ مهمة أصحاب الاختصاص. يلزم إذن مستقل قبل أي تطبيق فعلي.
+
+
+
+========== public-snapshot/national-readiness/engines/discover.py | Git blob d72b987a5c9423737e5b213811b3e272b4389c2b ==========
+"""Find usable intersections of idle capacity and recipient decisions, before booking."""
+import argparse
+from itertools import product
+import json
+from plan import read
+
+
+def discover(network):
+    out = []
+    offers = network["offers"]
+    if len({offer["id"] for offer in offers}) != len(offers):
+        raise ValueError("duplicate offer")
+    for question in network["questions"]:
+        choices = []
+        for role in ("research","review","receive"):
+            choices.append([o for o in offers if o["role"] == role and question["topic"] in o["topics"]
+                            and (question["site"] in o["serves"]) and
+                            (role != "receive" or o["institution"] == question["owner"])])
+        candidates = []
+        for author, reviewer, recipient in product(*choices):
+            if author["institution"] == reviewer["institution"]:
+                continue
+            chain = []
+            end = 0
+            for offer, role in zip((author,reviewer,recipient),("research","review","receive")):
+                free = set(offer["slots"]) - set(offer["reserved"])
+                duration = question["duration"][role]
+                if type(duration) is not int or duration < 1:
+                    raise ValueError("invalid duration")
+                start = next((t for t in sorted(free) if t > end and
+                              set(range(t,t+duration)) <= free and t+duration-1 <= question["due"]),None)
+                if start is None:
+                    break
+                end = start+duration-1
+                chain.append(dict(offer=offer["id"], start=start,end=end))
+            if len(chain) == 3:
+                candidates.append(chain)
+        out.append(dict(question=question["id"], choice=question["decision"], proposed_by=question["proposer"],
+                        candidates=candidates))
+    # Report conflicts between candidates on different files. The owners choose which to reserve.
+    conflicts = []
+    for i, first in enumerate(out):
+        for second in out[i+1:]:
+            for a,b in product(first["candidates"],second["candidates"]):
+                common = [(x["offer"], max(x["start"],y["start"]), min(x["end"],y["end"]))
+                          for x,y in product(a,b) if x["offer"]==y["offer"] and
+                          max(x["start"],y["start"])<=min(x["end"],y["end"])]
+                if common:
+                    conflicts.append(dict(questions=[first["question"],second["question"]], overlap=common))
+    return dict(questions=out, competing_slots=conflicts)
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("network")
+    args = parser.parse_args()
+    print(json.dumps(discover(read(args.network)),ensure_ascii=False,indent=2))
+
+
+
+========== public-snapshot/national-readiness/engines/handover.py | Git blob 2b4417a2548ff48e0dcfb2a448e482280d4b2d3a ==========
+"""Rehearse a recipient's routing decision on held-out, synthetic service tickets."""
+import argparse
+from collections import Counter
+import json
+from plan import read
+
+
+def evaluate(case, use_research=True):
+    decision = case["decision_round"]
+    receipt = case["receipt"]
+    current = dict(case["prior"])
+    reasons = []
+    if not use_research:
+        reasons.append("حُذفت وصلة البحث في تجربة المقارنة")
+    if not receipt["issuer"] or not receipt["receiver"] or receipt["issuer"] == receipt["receiver"]:
+        reasons.append("تعذر تمييز المرسل والمستلم")
+    if not receipt["accepted"] or not receipt["record"]:
+        reasons.append("ينقص سند الاستلام")
+    if not 1 <= receipt["observed"] <= receipt["known"] <= decision <= receipt["expires"]:
+        reasons.append("الدليل خارج نافذة القرار")
+    if receipt["edition"] != case["edition"]:
+        reasons.append("تغير معنى الرمز في إصدار الموقع")
+    support = {}
+    seen = set()
+    for row in case["observations"] + case["holdout"]:
+        if row["id"] in seen:
+            raise ValueError("duplicate or leaked ticket " + row["id"])
+        seen.add(row["id"])
+    if not case["holdout"]:
+        raise ValueError("empty held-out comparison")
+    for row in case["observations"]:
+        support.setdefault(row["code"], Counter())[row["destination"]] += 1
+    if not reasons:
+        for code, votes in support.items():
+            if len(votes) == 1 and sum(votes.values()) >= 2:
+                current[code] = next(iter(votes))
+    def score(rule):
+        by_group = {}
+        for row in case["holdout"]:
+            counts = by_group.setdefault(row["group"], [0,0])
+            counts[0] += rule.get(row["code"]) == row["destination"]
+            counts[1] += 1
+        return by_group
+    before, after = score(case["prior"]), score(current)
+    improved = any(after[g][0] > before[g][0] for g in before)
+    harm = any(after[g][0] < before[g][0] for g in before)
+    acceptable = improved and not harm and not reasons
+    return dict(owner=receipt["receiver"], edition=case["edition"], baseline=before,
+                trial=after, evidence=receipt["record"], reasons=reasons,
+                decision="احتفظ بالتعديل في التمرين" if acceptable else "احتفظ بالمسار السابق وأعد الفحص",
+                selected=current if acceptable else case["prior"], trial_rules=current)
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("case")
+    parser.add_argument("--disconnect", action="store_true")
+    args = parser.parse_args()
+    print(json.dumps(evaluate(read(args.case), not args.disconnect), ensure_ascii=False, indent=2))
+
+
+
+========== public-snapshot/national-readiness/engines/plan.py | Git blob 0af1f9bae9ebd22676c9dedc9ba3e5224829b28f ==========
+"""Small portfolio rehearsal. Run python plan.py case.json. Each slot is indivisible."""
+import argparse
+import json
+from itertools import combinations
+from pathlib import Path
+
+
+def validate(case):
+    horizon = case["deadline"]
+    if type(horizon) is not int or not 1 <= horizon <= 16:
+        raise ValueError("deadline must be 1..16")
+    if type(case["budget"]) is not int or case["budget"] < 0:
+        raise ValueError("invalid budget")
+    calendar = case["calendar"]
+    for slots in calendar.values():
+        if len(set(slots)) != len(slots) or any(type(t) is not int or t < 1 for t in slots):
+            raise ValueError("invalid calendar")
+    for item in case["reservations"]:
+        if item["resource"] not in calendar or not item["case"] or not item["slots"]:
+            raise ValueError("invalid reservation")
+    tasks = case["changes"]
+    if len(tasks) > 12 or len({t["id"] for t in tasks}) != len(tasks):
+        raise ValueError("at most 12 distinct changes")
+    for t in tasks:
+        if type(t["cost"]) is not int or t["cost"] < 0 or type(t["duration"]) is not int or t["duration"] < 1:
+            raise ValueError("invalid cost or duration")
+        resources = [t["owner"], *t["resources"]]
+        if len(resources) != len(set(resources)) or not set(resources) <= calendar.keys():
+            raise ValueError("unknown or repeated resource: " + t["id"])
+    if not case["goal"] or not case["selected_by"] or not case["stop_rule"]:
+        raise ValueError("record the goal, its proposer and the stopping rule")
+
+
+def plan(case):
+    validate(case)
+    missing = [k for k in ("mandate", "appeal", "independent_review", "protected_service")
+               if not case["safeguards"].get(k)]
+    if missing:
+        return {"status": "hold", "missing": missing, "alternatives": []}
+    horizon = case["deadline"]
+    blocked = {(r["resource"], t) for r in case["reservations"] for t in r["slots"]}
+    facts = set(case["given"])
+    goal = set(case["goal"])
+    pool = [t for t in case["changes"] if t["id"] in case["permitted"]]
+    relevant = set(goal)
+    for _ in pool:
+        for t in pool:
+            if relevant.intersection(t["produces"]):
+                relevant.update(t["needs"])
+    pool = [t for t in pool if relevant.intersection(t["produces"])]
+    # Search all subpackages. Report earliest feasible completion per inclusion-minimal set.
+    answers = []
+    minimal = []
+    for n in range(len(pool) + 1):
+        for subset in combinations(pool, n):
+            ids = {t["id"] for t in subset}
+            if any(previous <= ids for previous in minimal):
+                continue
+            cost = sum(t["cost"] for t in subset)
+            if cost > case["budget"]:
+                continue
+            options = {}
+            def schedule(left, known, busy, trace):
+                if not left:
+                    if goal <= known.keys():
+                        finish = max((x["end"] for x in trace), default=0)
+                        if not options or finish < options["finish"]:
+                            options.update(finish=finish, schedule=sorted(trace, key=lambda x:x["start"]))
+                    return
+                # Choose a topologically ready task. Enumerating its possible start
+                # times includes schedules where independent tasks execute earlier.
+                ready = [t for t in left if set(t["needs"]) <= known.keys()]
+                # With overlapping producers, explore every ready ordering so a
+                # later-enumerated producer can supply an earlier usable result.
+                for task in ready if overlapping else ready[:1]:
+                    earliest = max([1] + [known[k]+1 for k in task["needs"]])
+                    for start in range(earliest, horizon-task["duration"]+2):
+                        end = start+task["duration"]-1
+                        slots = {(r,t) for r in [task["owner"], *task["resources"]] for t in range(start,end+1)}
+                        if busy & slots or any(t not in case["calendar"][r] for r,t in slots):
+                            continue
+                        updated = dict(known)
+                        for fact in task["produces"]:
+                            updated[fact] = min(updated.get(fact,end), end)
+                        entry = dict(change=task["id"], owner=task["owner"], start=start, end=end)
+                        schedule([t for t in left if t != task], updated, busy | slots, trace+[entry])
+            produced = [f for task in subset for f in task["produces"] if f not in facts]
+            overlapping = len(produced) != len(set(produced))
+            schedule(list(subset), dict.fromkeys(facts,0), blocked, [])
+            if options:
+                minimal.append(ids)
+                answers.append(dict(cost=cost, changes=sorted(ids), **options))
+    return dict(status="existing" if goal<=facts else "candidate" if answers else "unresolved",
+                selected_by=case["selected_by"], goal=case["goal"], stop_rule=case["stop_rule"],
+                reservations=case["reservations"], alternatives=sorted(answers,key=lambda x:(x["cost"],x["finish"])))
+
+
+def read(path):
+    return json.loads(Path(path).read_text(encoding="utf-8-sig"))
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("case")
+    args = parser.parse_args()
+    print(json.dumps(plan(read(args.case)), ensure_ascii=False, indent=2))
+
+
+
+========== public-snapshot/national-readiness/engines/portfolio.py | Git blob 2edeadae8ceac81cf8e29aa6acc0f985ca80db56 ==========
+"""Rehearse a small multi-case portfolio with shared tasks and exclusive calendars."""
+import argparse
+from itertools import product
+import json
+from plan import read
+
+
+def assess(data):
+    tasks = {t['id']: t for t in data['tasks']}
+    if len(tasks) != len(data['tasks']):
+        raise ValueError('duplicate task')
+    calendar = {r: set(times) for r, times in data['calendar'].items()}
+    protected = {(r, n) for row in data['reservations'] for r, n in
+                 product([row['resource']], row['slots'])}
+    if not protected <= {(r, n) for r, times in calendar.items() for n in times}:
+        raise ValueError('reservation outside calendar')
+    cases = data['cases']
+    if not cases or len(cases) > 5 or len(tasks) > 16:
+        raise ValueError('small rehearsal only')
+    for t in tasks.values():
+        if set(t['resources']) - calendar.keys() or t['duration'] < 1:
+            raise ValueError('invalid resources or duration')
+        if set(t['depends']) - tasks.keys() or t['id'] in t['depends']:
+            raise ValueError('invalid dependency')
+    for c in cases:
+        if c['deadline'] < 1 or not c['options']:
+            raise ValueError('invalid case')
+        if any(set(option['tasks']) - tasks.keys() for option in c['options']):
+            raise ValueError('unknown task')
+    outcomes = []
+    for selected in product(*(c['options'] for c in cases)):
+        chosen = set().union(*(set(o['tasks']) for o in selected))
+        # Shared products are computed once. A task may serve two owners only
+        # where both case options explicitly cite that task.
+        needed = set(chosen)
+        for _ in tasks:
+            needed |= {d for t in needed for d in tasks[t]['depends']}
+        allowed = set().union(*(set(o['tasks']) for o in selected))
+        allowed |= set(data.get('shared_prerequisites', []))
+        if needed - allowed:
+            continue
+        budget = sum(tasks[t]['cost'] for t in needed)
+        if budget > data['budget']:
+            continue
+        best = None
+        def visit(placed, busy, trace):
+            nonlocal best
+            if len(placed) == len(needed):
+                ends = {t['task']: t['end'] for t in trace}
+                if any(max((ends[t] for t in option['tasks']), default=0) > case['deadline']
+                       for case, option in zip(cases, selected)):
+                    return
+                finish = max(ends.values(), default=0)
+                candidate = (finish, sorted(trace, key=lambda x:(x['start'],x['task'])))
+                if best is None or (finish, [(x['start'],x['task']) for x in candidate[1]]) < (best[0], [(x['start'],x['task']) for x in best[1]]):
+                    best = candidate
+                return
+            for name in sorted(needed - placed):
+                task = tasks[name]
+                if not set(task['depends']) <= placed:
+                    continue
+                earliest = max([1] + [next(x['end'] + 1 for x in trace if x['task'] == d)
+                                      for d in task['depends']])
+                # A task shared by two options must meet both deadlines.
+                latest = min([c['deadline'] for c, option in zip(cases, selected)
+                              if name in option['tasks']] or [data['horizon']])
+                for start in range(earliest, min(latest, data['horizon']) - task['duration'] + 2):
+                    end = start + task['duration'] - 1
+                    slots = {(r, n) for r, n in product(task['resources'], range(start, end+1))}
+                    if slots & (busy | protected) or any(n not in calendar[r] for r,n in slots):
+                        continue
+                    visit(placed | {name}, busy | slots,
+                          trace + [dict(task=name,start=start,end=end)])
+        visit(set(), set(), [])
+        if best:
+            outcomes.append(dict(options=[o['id'] for o in selected],cost=budget,
+                                 finish=best[0],schedule=best[1],tasks=sorted(needed)))
+    outcomes.sort(key=lambda x:(x['cost'],x['finish'],x['options']))
+    return dict(status='candidate' if outcomes else 'unresolved',feasible=outcomes,
+                distinct_tasks=sum(len(x['tasks']) for x in outcomes),
+                note='كل خيار في الجدول مرشح تدريب، ويحدد أصحاب الولاية المستفيد والتوزيع')
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('input')
+    args = parser.parse_args()
+    print(json.dumps(assess(read(args.input)),ensure_ascii=False,indent=2))
+
+
+
+========== public-snapshot/national-readiness/engines/renewal.py | Git blob 22268340749ebafec9419b33fac25e6955594afa ==========
+"""Compose declared capability contracts; reuse the existing portfolio scheduler.
+All outputs are candidate schedules, never field evidence or authorization.
+"""
+from itertools import product, combinations
+from pathlib import Path
+import csv, hashlib, json
+from portfolio import assess
+
+ROOT = Path(__file__).resolve().parents[1]
+def catalog():
+    with (ROOT/'moves.csv').open(encoding='utf-8-sig',newline='') as f:
+        return {r['الحركة']: r for r in csv.DictReader(f)}
+
+def key(value):
+    # A title alone never establishes equivalence.
+    if not isinstance(value,list) or len(value)!=4 or not all(isinstance(x,str) and x.strip() for x in value):
+        raise ValueError('contract needs product, context, metric and edition')
+    return tuple(value)
+
+def signature(value):
+    return hashlib.sha256(json.dumps(value,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()
+
+def analyze(data):
+    if data.get('mode')!='synthetic':
+        raise ValueError('only synthetic rehearsal; actual validation remains with owners')
+    guards=('mandate','appeal','independent_review','protected_service')
+    missing=[g for g in guards if data.get('safeguards',{}).get(g) is not True]
+    if missing:
+        return dict(status='hold',missing=missing,opportunities=[],portfolio=[])
+    moves=catalog()
+    actions=data['actions']; assets=data['assets']
+    if not 1<=len(actions)<=24 or len(assets)>24:
+        raise ValueError('bounded pilot: at most 24 actions and assets')
+    if len({a['id'] for a in actions})!=len(actions) or len({a['id'] for a in assets})!=len(assets):
+        raise ValueError('duplicate identity')
+    rejected=[]; gaps=[]; variants={}; by_output={}; goals={}
+    horizon=data['horizon']
+    if type(horizon) is not int or not 1<=horizon<=16 or type(data['budget']) is not int or data['budget']<0:
+        raise ValueError('invalid horizon or budget')
+    for a in actions:
+        k=key(a['output'])
+        if type(a['cost']) is not int or a['cost']<0 or type(a['duration']) is not int or a['duration']<1:
+            raise ValueError('invalid cost or duration')
+        for n in a['needs']: key(n)
+        if not a.get('owner') or not a.get('reviewer') or a['owner']==a['reviewer']:
+            raise ValueError('separate accountable owner and reviewer')
+        if a.get('movement'):
+            if a['movement'] not in moves or not a.get('mapping'):
+                raise ValueError('untraceable movement mapping')
+        elif not a.get('new_function'):
+            raise ValueError('explain new function instead of inventing movement code')
+        if a.get('purpose'):
+            g=(a['purpose'],a['beneficiary'],a['proposer'],a['stop_rule'],a['deadline'],a['recipient'])
+            if not all(g) or not 1<=g[4]<=horizon or a['recipient'] not in a['receivers']:
+                raise ValueError('incomplete proposed opportunity')
+            if k in goals and goals[k]!=g:
+                raise ValueError('inconsistent goal contract')
+            goals[k]=g
+        if a.get('permission') is not True or a.get('conditions') is not True:
+            rejected.append(dict(action=a['id'],reason='permission or condition not established in scenario'))
+            continue
+        by_output.setdefault(k,[]).append(a)
+    for asset in assets:
+        key(asset['contract'])
+    def supplied(contract,receiver):
+        for asset in assets:
+            if key(asset['contract'])!=contract: continue
+            for receipt in asset.get('receipts',[]):
+                if receipt.get('receiver')!=receiver: continue
+                valid=(asset.get('state') in ('offer','observed','transferred') and asset.get('record')
+                    and receipt.get('accepted') is True and receipt.get('record')
+                    and asset.get('issuer') and receipt.get('source')==asset.get('issuer') and receipt.get('source')!=receiver
+                    and receipt.get('reviewer') not in (None,'',receiver,asset.get('issuer'))
+                    and receipt.get('contract')==asset['contract']
+                    and type(receipt.get('known')) is int and type(receipt.get('expires')) is int
+                    and type(asset.get('observed')) is int
+                    and 0<=asset['observed']<=receipt['known']<=receipt['expires']
+                    and asset.get('revoked') is not True and receipt.get('revoked') is not True)
+                if valid:
+                    yield ('asset',asset['id'],receipt['record'],receipt['known'],receipt['expires'])
+                else:
+                    rejected.append(dict(asset=asset['id'],receiver=receiver,reason='reuse receipt invalid'))
+    def routes(contract,receiver,stack=(),allow_asset=True):
+        found=False
+        if allow_asset:
+            for source in supplied(contract,receiver):
+                found=True
+                yield source
+        if contract in stack:
+            if not found: gaps.append(dict(contract=contract,receiver=receiver,reason='circular dependency without an accepted initial asset'))
+            return
+        for a in by_output.get(contract,[]):
+            if receiver not in a['receivers']:
+                continue
+            alternatives=[list(routes(key(n),a['owner'],stack+(contract,))) for n in a['needs']]
+            if any(not x for x in alternatives):
+                continue
+            for dependencies in product(*alternatives):
+                ident=signature([a['id'],dependencies])[:24]
+                deps=sorted({x[1] for x in dependencies if x[0]=='task'})
+                windows=[(x[3],x[4]) for x in dependencies if x[0]=='asset']
+                window=sorted(set.intersection(set(range(1,horizon+1)),*(set(range(max(1,lo+1),hi+1)) for lo,hi in windows)))
+                guard='window:'+ident
+                resources=list(dict.fromkeys([a['owner'],*a['resources'],guard]))
+                variants[ident]=dict(id=ident,owner=a['owner'],depends=deps,resources=resources,
+                    cost=a['cost'],duration=a['duration'],action=a['id'],inputs=list(dependencies),
+                    output=a['output'],window=window,guard=guard,movement=a.get('movement'),
+                    title=moves[a['movement']]['العنوان'] if a.get('movement') else a['new_function'])
+                if len(variants)>64: raise ValueError('candidate bound exceeded: narrow explicitly')
+                found=True
+                yield ('task',ident)
+        if not found:
+            gaps.append(dict(contract=contract,receiver=receiver,reason='no accepted initial asset or eligible producer chain'))
+    roots={}
+    for k,g in goals.items():
+        roots[k]=list(dict.fromkeys(r[1] for r in routes(k,g[-1],allow_asset=False)))
+    def closure(ids):
+        selected=set(ids)
+        while True:
+            expanded=selected|{d for t in selected for d in variants[t]['depends']}
+            if expanded==selected: return selected
+            selected=expanded
+    def schedule(keys):
+        combos=1
+        for k in keys: combos*=len(roots[k])
+        if combos>256: raise ValueError('portfolio bound exceeded: narrow explicitly')
+        feasible=[]
+        for chosen in product(*(roots[k] for k in keys)):
+            needed=closure(chosen)
+            if len(needed)>16: raise ValueError('existing portfolio bound exceeded')
+            selected=[variants[i] for i in sorted(needed)]
+            # Do not silently duplicate the same declared action with conflicting lineages.
+            if len({v['action'] for v in selected})!=len(selected):
+                continue
+            calendar={k:list(v) for k,v in data['calendar'].items()}
+            for v in selected: calendar[v['guard']]=v['window']
+            cases=[dict(id=k[0],deadline=goals[k][4],options=[dict(id=root,tasks=[root])]) for k,root in zip(keys,chosen)]
+            inp=dict(horizon=horizon,budget=data['budget'],calendar=calendar,reservations=data['reservations'],
+                tasks=[{k:v[k] for k in ('id','owner','depends','resources','cost','duration')} for v in selected],
+                cases=cases,shared_prerequisites=sorted(needed))
+            for ans in assess(inp)['feasible']:
+                trace=[dict(row,action=variants[row['task']]['action'],output=variants[row['task']]['output'][0],
+                    owner=variants[row['task']]['owner'],movement=variants[row['task']]['title'],
+                    inputs=variants[row['task']]['inputs']) for row in ans['schedule']]
+                feasible.append(dict(cost=ans['cost'],finish=ans['finish'],roots=list(chosen),
+                    actions=sorted(v['action'] for v in selected),trace=trace))
+        return sorted(feasible,key=lambda x:(x['cost'],x['finish'],x['actions'],x['roots']))
+    opportunities=[]
+    for k,g in goals.items():
+        opportunities.append(dict(contract=k,purpose=g[0],beneficiary=g[1],proposer=g[2],
+            stop_rule=g[3],recipient=g[-1],alternatives=schedule([k])))
+    if len(goals)>5: raise ValueError('existing five-case portfolio bound')
+    portfolio=schedule(list(goals)) if goals else []
+    # If all goals cannot coexist, expose feasible subsets, not a chosen priority.
+    partial=[]
+    if not portfolio and len(goals)>1:
+        for n in range(1,len(goals)):
+            for keys in combinations(goals,n):
+                alternatives=schedule(keys)
+                if alternatives:
+                    partial.append(dict(goals=[list(k) for k in keys],alternatives=alternatives))
+    def unique(rows):
+        return list({signature(x):x for x in rows}.values())
+    return dict(status='candidate' if any(o['alternatives'] for o in opportunities) else 'unresolved',
+        opportunities=opportunities,portfolio=portfolio,partial_portfolios=partial,rejected=unique(rejected),
+        route_gaps=unique(gaps),
+        catalog_count=len(moves),variant_count=len(variants),
+        limitation='synthetic conditional candidates only; no observed benefit, actual consent or transfer asserted')
+
+
+
+========== public-snapshot/national-readiness/engines/windows.py | Git blob 08d677e1ca30b0431f690969ff121402f1f08008 ==========
+"""Generate timing witnesses for the two uses of a shared sample in the browser lab."""
+import json
+from portfolio import assess
+
+
+def timing(slots, first, routes=('صنع', 'تعلم')):
+    # The independent repeat uses its own bench. Only the two trials compete.
+    tasks = []
+    cases = []
+    for route in routes:
+        owner = 'ورشة' if route == 'صنع' else 'معهد'
+        accept = 'مستلم ' + route
+        tasks.extend([
+            dict(id=route, owner=owner, depends=[], resources=[owner, 'محطة'], duration=1, cost=1),
+            dict(id=accept, owner=accept, depends=[route], resources=[accept], duration=1, cost=1)
+        ])
+        cases.append(dict(id=route, deadline=3 if route == 'صنع' else 4,
+                          options=[dict(id=route, tasks=[accept])]))
+    calendar = {r: [1, 2, 3, 4] for t in tasks for r in t['resources']}
+    calendar['محطة'] = slots
+    if first:
+        calendar['ورشة' if first == 'صنع' else 'معهد'] = [min(slots)]
+    result = assess(dict(horizon=4, tasks=tasks, cases=cases, calendar=calendar,
+                         budget=4, shared_prerequisites=list(routes), reservations=[]))
+    return result['feasible'][0]['schedule'] if result['feasible'] else []
+
+
+def witnesses():
+    result = {}
+    for slots in ([1, 2], [1, 3], [1], [3]):
+        key = ''.join(map(str, slots))
+        result[key] = {first: timing(slots, first) for first in ('صنع', 'تعلم')}
+        for route in ('صنع', 'تعلم'):
+            result[key][route + ' فقط'] = timing(slots, None, (route,))
+    return result
+
+
+if __name__ == '__main__':
+    print(json.dumps(witnesses(), ensure_ascii=False, indent=2))
+
+
+
+========== public-snapshot/national-readiness/engines/run_renewal.py | Git blob 9789e64918748078d2d5a4bbce0bded253edb127 ==========
+"""Run a synthetic capacity scenario locally."""
+import argparse
+import json
+from plan import read
+from renewal import analyze
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("scenario")
+    print(json.dumps(analyze(read(parser.parse_args().scenario)), ensure_ascii=False, indent=2))
+
+
+
+========== public-snapshot/national-readiness/engines/case.json | Git blob 91c047436df17447813c561298f689f88623d63d ==========
+{
+  "selected_by": "ممثل المستعملين في بروفة افتراضية، طلب مساراً صالحاً عند تغير ترميز البلاغات",
+  "goal": [
+    "نسخة مقبولة"
+  ],
+  "stop_rule": "تغلق التجربة عند الجولة الرابعة أو انسحاب المستلم، ويستمر استقبال البلاغات القائم.",
+  "deadline": 4,
+  "budget": 5,
+  "given": [
+    "بلاغات تدريب",
+    "شاهد ممارس"
+  ],
+  "safeguards": {
+    "mandate": "تمرين فقط",
+    "appeal": "مراجع التمرين",
+    "independent_review": "مراجع غير واضع الدليل",
+    "protected_service": "حجز قائم موضح في التقويم"
+  },
+  "reservations": [
+    {
+      "resource": "المعمل",
+      "slots": [
+        2
+      ],
+      "case": "معايرة قائمة"
+    }
+  ],
+  "changes": [
+    {
+      "id": "ب5 · فحص الشواهد",
+      "owner": "الجامعة",
+      "needs": [
+        "بلاغات تدريب"
+      ],
+      "produces": [
+        "دليل مراجع"
+      ],
+      "cost": 1,
+      "resources": [
+        "مراجع بحث"
+      ],
+      "duration": 1
+    },
+    {
+      "id": "ف4 · مراجعة الممارسة",
+      "owner": "المعهد",
+      "needs": [
+        "شاهد ممارس"
+      ],
+      "produces": [
+        "مهمة تدريب"
+      ],
+      "cost": 1,
+      "resources": [],
+      "duration": 1
+    },
+    {
+      "id": "ف1 · تعديل المهمة",
+      "owner": "المعهد",
+      "needs": [
+        "دليل مراجع",
+        "مهمة تدريب"
+      ],
+      "produces": [
+        "نسخة مختبرة"
+      ],
+      "cost": 1,
+      "resources": [
+        "المعمل"
+      ],
+      "duration": 1
+    },
+    {
+      "id": "ف1 · اختبار محمول",
+      "owner": "المعهد",
+      "needs": [
+        "دليل مراجع",
+        "مهمة تدريب"
+      ],
+      "produces": [
+        "نسخة مختبرة"
+      ],
+      "cost": 2,
+      "resources": [
+        "حقيبة متنقلة"
+      ],
+      "duration": 1
+    },
+    {
+      "id": "قبول المستلم",
+      "owner": "البلدية",
+      "needs": [
+        "نسخة مختبرة"
+      ],
+      "produces": [
+        "نسخة مقبولة"
+      ],
+      "cost": 1,
+      "resources": [
+        "ممثل المستخدمين"
+      ],
+      "duration": 1
+    }
+  ],
+  "permitted": [
+    "ب5 · فحص الشواهد",
+    "ف4 · مراجعة الممارسة",
+    "ف1 · تعديل المهمة",
+    "ف1 · اختبار محمول",
+    "قبول المستلم"
+  ],
+  "calendar": {
+    "الجامعة": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "مراجع بحث": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "المعهد": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "المعمل": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "حقيبة متنقلة": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "البلدية": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "ممثل المستخدمين": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "opportunity": {
+    "قدرة معروضة": "وقت مراجع جامعي وحقيبة معهد متنقلة",
+    "إشارة": "تبدل واجهة البلاغات في دورة لاحقة",
+    "إزاحة": "النقل أغلى بوحدة افتراضية، والمعمل محجوز في الجولة الثانية",
+    "سؤال مضاد": "هل تكفي مهمة قائمة لدى البلدية؟ سجّل شاهدها في given إن ثبت قبولها."
+  }
+}
+
+
+
+========== public-snapshot/national-readiness/engines/portfolio.json | Git blob 579863a16883a7e2d2899435e4560191f0f2c0c5 ==========
+{
+  "horizon": 6,
+  "budget": 10,
+  "calendar": {
+    "جامعة": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "مركز": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "معهد": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "بلدية": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "مصنع": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "مراجع مستقل": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "معمل": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "حقيبة": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  "reservations": [
+    {
+      "resource": "معمل",
+      "slots": [
+        2
+      ],
+      "case": "تعليم قائم"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "سؤال المجتمع",
+      "owner": "بلدية",
+      "depends": [],
+      "resources": [
+        "بلدية"
+      ],
+      "cost": 1,
+      "duration": 1
+    },
+    {
+      "id": "بحث قابل للاستعمال",
+      "owner": "جامعة",
+      "depends": [
+        "سؤال المجتمع"
+      ],
+      "resources": [
+        "جامعة"
+      ],
+      "cost": 1,
+      "duration": 1
+    },
+    {
+      "id": "مراجعة مستقلة",
+      "owner": "مراجع مستقل",
+      "depends": [
+        "بحث قابل للاستعمال"
+      ],
+      "resources": [
+        "مراجع مستقل"
+      ],
+      "cost": 1,
+      "duration": 1
+    },
+    {
+      "id": "تصميم مهمة",
+      "owner": "معهد",
+      "depends": [
+        "مراجعة مستقلة"
+      ],
+      "resources": [
+        "معهد"
+      ],
+      "cost": 1,
+      "duration": 1
+    },
+    {
+      "id": "تجربة المعمل",
+      "owner": "معهد",
+      "depends": [
+        "تصميم مهمة"
+      ],
+      "resources": [
+        "معهد",
+        "معمل"
+      ],
+      "cost": 1,
+      "duration": 1
+    },
+    {
+      "id": "تجربة متنقلة",
+      "owner": "معهد",
+      "depends": [
+        "تصميم مهمة"
+      ],
+      "resources": [
+        "معهد",
+        "حقيبة"
+      ],
+      "cost": 2,
+      "duration": 1
+    },
+    {
+      "id": "قبول البلدية",
+      "owner": "بلدية",
+      "depends": [
+        "تجربة المعمل"
+      ],
+      "resources": [
+        "بلدية"
+      ],
+      "cost": 1,
+      "duration": 1
+    },
+    {
+      "id": "قبول البلدية المحمول",
+      "owner": "بلدية",
+      "depends": [
+        "تجربة متنقلة"
+      ],
+      "resources": [
+        "بلدية"
+      ],
+      "cost": 1,
+      "duration": 1
+    },
+    {
+      "id": "تهيئة خط إنتاج",
+      "owner": "مصنع",
+      "depends": [
+        "مراجعة مستقلة"
+      ],
+      "resources": [
+        "مصنع",
+        "معمل"
+      ],
+      "cost": 1,
+      "duration": 1
+    },
+    {
+      "id": "تهيئة محمولة",
+      "owner": "مصنع",
+      "depends": [
+        "مراجعة مستقلة"
+      ],
+      "resources": [
+        "مصنع",
+        "حقيبة"
+      ],
+      "cost": 2,
+      "duration": 1
+    },
+    {
+      "id": "قبول الصناعة",
+      "owner": "مركز",
+      "depends": [
+        "تهيئة خط إنتاج"
+      ],
+      "resources": [
+        "مركز"
+      ],
+      "cost": 1,
+      "duration": 1
+    },
+    {
+      "id": "قبول الصناعة المحمول",
+      "owner": "مركز",
+      "depends": [
+        "تهيئة محمولة"
+      ],
+      "resources": [
+        "مركز"
+      ],
+      "cost": 1,
+      "duration": 1
+    }
+  ],
+  "cases": [
+    {
+      "id": "تكوين قدرة تعليمية",
+      "deadline": 6,
+      "options": [
+        {
+          "id": "معمل",
+          "tasks": [
+            "قبول البلدية"
+          ]
+        },
+        {
+          "id": "محمول",
+          "tasks": [
+            "قبول البلدية المحمول"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "تطوير إنتاج",
+      "deadline": 6,
+      "options": [
+        {
+          "id": "معمل",
+          "tasks": [
+            "قبول الصناعة"
+          ]
+        },
+        {
+          "id": "محمول",
+          "tasks": [
+            "قبول الصناعة المحمول"
+          ]
+        }
+      ]
+    }
+  ],
+  "shared_prerequisites": [
+    "سؤال المجتمع",
+    "بحث قابل للاستعمال",
+    "مراجعة مستقلة",
+    "تصميم مهمة",
+    "تجربة المعمل",
+    "تجربة متنقلة",
+    "تهيئة خط إنتاج",
+    "تهيئة محمولة"
+  ]
+}
+
+
+
+========== public-snapshot/national-readiness/engines/renewal-heat.json | Git blob 4f26fc95e467108378d941e67eea7a34e3159f95 ==========
+{
+  "actions": [
+    {
+      "conditions": true,
+      "cost": 2,
+      "duration": 2,
+      "id": "دمج قياس تقليدي",
+      "mapping": "",
+      "movement": null,
+      "needs": [
+        [
+          "قياسات حرارة",
+          "حي افتراضي",
+          "صلاحية للمقارنة المكانية",
+          "إصدار 1"
+        ],
+        [
+          "خرائط مواقع",
+          "حي افتراضي",
+          "صلاحية للمقارنة المكانية",
+          "إصدار 1"
+        ]
+      ],
+      "new_function": "وظيفة تخصصية مقترحة: دمج قياس تقليدي",
+      "output": [
+        "خريطة تعرض",
+        "حي افتراضي",
+        "صلاحية للمقارنة المكانية",
+        "إصدار 1"
+      ],
+      "owner": "جامعة هندسية",
+      "permission": true,
+      "receivers": [
+        "مركز مراجعة"
+      ],
+      "resources": [],
+      "reviewer": "مراجع خارجي"
+    },
+    {
+      "conditions": true,
+      "cost": 1,
+      "duration": 1,
+      "id": "دمج قياس بأداة جديدة",
+      "mapping": "",
+      "movement": null,
+      "needs": [
+        [
+          "قياسات حرارة",
+          "حي افتراضي",
+          "صلاحية للمقارنة المكانية",
+          "إصدار 1"
+        ],
+        [
+          "خرائط مواقع",
+          "حي افتراضي",
+          "صلاحية للمقارنة المكانية",
+          "إصدار 1"
+        ],
+        [
+          "أداة قياس جديدة",
+          "حي افتراضي",
+          "صلاحية للمقارنة المكانية",
+          "إصدار 1"
+        ]
+      ],
+      "new_function": "وظيفة تخصصية مقترحة: دمج قياس بأداة جديدة",
+      "output": [
+        "خريطة تعرض",
+        "حي افتراضي",
+        "صلاحية للمقارنة المكانية",
+        "إصدار 1"
+      ],
+      "owner": "جامعة هندسية",
+      "permission": true,
+      "receivers": [
+        "مركز مراجعة"
+      ],
+      "resources": [],
+      "reviewer": "مراجع خارجي"
+    },
+    {
+      "conditions": true,
+      "cost": 1,
+      "duration": 1,
+      "id": "فحص تفسير التعرض",
+      "mapping": "اقتراح توظيف وظيفي؛ يلزم فحص المختص لشرط الأصل",
+      "movement": "ب3",
+      "needs": [
+        [
+          "خريطة تعرض",
+          "حي افتراضي",
+          "صلاحية للمقارنة المكانية",
+          "إصدار 1"
+        ],
+        [
+          "إرشاد صحي",
+          "حي افتراضي",
+          "صلاحية للمقارنة المكانية",
+          "إصدار 1"
+        ]
+      ],
+      "new_function": null,
+      "output": [
+        "خريطة مراجعة",
+        "حي افتراضي",
+        "صلاحية للمقارنة المكانية",
+        "إصدار 1"
+      ],
+      "owner": "مركز مراجعة",
+      "permission": true,
+      "receivers": [
+        "إدارة محلية"
+      ],
+      "resources": [],
+      "reviewer": "مراجع خارجي"
+    },
+    {
+      "beneficiary": "فئة مستفيدة افتراضية تختار الغاية",
+      "conditions": true,
+      "cost": 1,
+      "deadline": 4,
+      "duration": 1,
+      "id": "تصميم بدائل الظل",
+      "mapping": "اقتراح توظيف وظيفي؛ يلزم فحص المختص لشرط الأصل",
+      "movement": "ش18",
+      "needs": [
+        [
+          "خريطة مراجعة",
+          "حي افتراضي",
+          "صلاحية للمقارنة المكانية",
+          "إصدار 1"
+        ]
+      ],
+      "new_function": null,
+      "output": [
+        "بدائل ظل قابلة للفحص",
+        "حي افتراضي",
+        "صلاحية للمقارنة المكانية",
+        "إصدار 1"
+      ],
+      "owner": "إدارة محلية",
+      "permission": true,
+      "proposer": "أصحاب الغاية في التمرين",
+      "purpose": "فحص حماية المشاة من التعرض",
+      "receivers": [
+        "لجنة محلية"
+      ],
+      "recipient": "لجنة محلية",
+      "resources": [],
+      "reviewer": "مراجع خارجي",
+      "stop_rule": "وقف عند نقص الحق أو صلاحية المورد أو عدم قبول المستلم"
+    }
+  ],
+  "assets": [
+    {
+      "contract": [
+        "قياسات حرارة",
+        "حي افتراضي",
+        "صلاحية للمقارنة المكانية",
+        "إصدار 1"
+      ],
+      "id": "قياس",
+      "issuer": "مرفق أرصاد",
+      "observed": 0,
+      "receipts": [
+        {
+          "accepted": true,
+          "contract": [
+            "قياسات حرارة",
+            "حي افتراضي",
+            "صلاحية للمقارنة المكانية",
+            "إصدار 1"
+          ],
+          "expires": 6,
+          "known": 0,
+          "receiver": "جامعة هندسية",
+          "record": "قياس / جامعة هندسية",
+          "reviewer": "مراجع مستقل عن الطرفين",
+          "source": "مرفق أرصاد"
+        }
+      ],
+      "record": "شاهد اصطناعي قياس",
+      "state": "offer"
+    },
+    {
+      "contract": [
+        "إرشاد صحي",
+        "حي افتراضي",
+        "صلاحية للمقارنة المكانية",
+        "إصدار 1"
+      ],
+      "id": "صحة",
+      "issuer": "جهة صحة",
+      "observed": 0,
+      "receipts": [
+        {
+          "accepted": true,
+          "contract": [
+            "إرشاد صحي",
+            "حي افتراضي",
+            "صلاحية للمقارنة المكانية",
+            "إصدار 1"
+          ],
+          "expires": 6,
+          "known": 0,
+          "receiver": "مركز مراجعة",
+          "record": "صحة / مركز مراجعة",
+          "reviewer": "مراجع مستقل عن الطرفين",
+          "source": "جهة صحة"
+        }
+      ],
+      "record": "شاهد اصطناعي صحة",
+      "state": "offer"
+    },
+    {
+      "contract": [
+        "خرائط مواقع",
+        "حي افتراضي",
+        "صلاحية للمقارنة المكانية",
+        "إصدار 1"
+      ],
+      "id": "مواقع",
+      "issuer": "مساحة محلية",
+      "observed": 0,
+      "receipts": [
+        {
+          "accepted": true,
+          "contract": [
+            "خرائط مواقع",
+            "حي افتراضي",
+            "صلاحية للمقارنة المكانية",
+            "إصدار 1"
+          ],
+          "expires": 6,
+          "known": 0,
+          "receiver": "جامعة هندسية",
+          "record": "مواقع / جامعة هندسية",
+          "reviewer": "مراجع مستقل عن الطرفين",
+          "source": "مساحة محلية"
+        }
+      ],
+      "record": "شاهد اصطناعي مواقع",
+      "state": "offer"
+    }
+  ],
+  "budget": 4,
+  "calendar": {
+    "إدارة محلية": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "جامعة هندسية": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "مركز مراجعة": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "horizon": 4,
+  "mode": "synthetic",
+  "reservations": [],
+  "safeguards": {
+    "appeal": true,
+    "independent_review": true,
+    "mandate": true,
+    "protected_service": true
+  }
+}
+
+
+
+========== public-snapshot/national-readiness/engines/renewal-reuse.json | Git blob 6065e79b43cdf392f0ad3f4063bae927bee54b87 ==========
+{
+  "actions": [
+    {
+      "conditions": true,
+      "cost": 2,
+      "duration": 2,
+      "id": "إعادة بحث مستقلة",
+      "mapping": "اقتراح توظيف وظيفي؛ يلزم فحص المختص لشرط الأصل",
+      "movement": "ب1",
+      "needs": [],
+      "new_function": null,
+      "output": [
+        "درس فرز بلاغات",
+        "سياق خدمة تجريبي",
+        "صواب القرار لكل فئة",
+        "إصدار 1"
+      ],
+      "owner": "جامعة",
+      "permission": true,
+      "receivers": [
+        "معهد",
+        "بلدية"
+      ],
+      "resources": [],
+      "reviewer": "مراجع خارجي"
+    },
+    {
+      "beneficiary": "فئة مستفيدة افتراضية تختار الغاية",
+      "conditions": true,
+      "cost": 1,
+      "deadline": 4,
+      "duration": 1,
+      "id": "تدريب خلف",
+      "mapping": "اقتراح توظيف وظيفي؛ يلزم فحص المختص لشرط الأصل",
+      "movement": "ش25",
+      "needs": [
+        [
+          "درس فرز بلاغات",
+          "سياق خدمة تجريبي",
+          "صواب القرار لكل فئة",
+          "إصدار 1"
+        ]
+      ],
+      "new_function": null,
+      "output": [
+        "مسار تدريب خلف",
+        "سياق تدريبي واحد",
+        "معيار مراجعة محدد",
+        "إصدار 1"
+      ],
+      "owner": "معهد",
+      "permission": true,
+      "proposer": "أصحاب الغاية في التمرين",
+      "purpose": "تجربة انتقال القدرة إلى خلف",
+      "receivers": [
+        "متدربون"
+      ],
+      "recipient": "متدربون",
+      "resources": [],
+      "reviewer": "مراجع خارجي",
+      "stop_rule": "وقف عند نقص الحق أو صلاحية المورد أو عدم قبول المستلم"
+    },
+    {
+      "beneficiary": "فئة مستفيدة افتراضية تختار الغاية",
+      "conditions": true,
+      "cost": 1,
+      "deadline": 4,
+      "duration": 1,
+      "id": "فحص الاستعمال المحلي",
+      "mapping": "اقتراح توظيف وظيفي؛ يلزم فحص المختص لشرط الأصل",
+      "movement": "ف30",
+      "needs": [
+        [
+          "درس فرز بلاغات",
+          "سياق خدمة تجريبي",
+          "صواب القرار لكل فئة",
+          "إصدار 1"
+        ]
+      ],
+      "new_function": null,
+      "output": [
+        "بدائل استقبال بلاغات",
+        "سياق تدريبي واحد",
+        "معيار مراجعة محدد",
+        "إصدار 1"
+      ],
+      "owner": "بلدية",
+      "permission": true,
+      "proposer": "أصحاب الغاية في التمرين",
+      "purpose": "اختبار تطبيق محلي جديد",
+      "receivers": [
+        "مستخدمون"
+      ],
+      "recipient": "مستخدمون",
+      "resources": [],
+      "reviewer": "مراجع خارجي",
+      "stop_rule": "وقف عند نقص الحق أو صلاحية المورد أو عدم قبول المستلم"
+    }
+  ],
+  "assets": [
+    {
+      "contract": [
+        "درس فرز بلاغات",
+        "سياق خدمة تجريبي",
+        "صواب القرار لكل فئة",
+        "إصدار 1"
+      ],
+      "id": "درس دورة سابقة",
+      "issuer": "فريق سابق",
+      "observed": 0,
+      "receipts": [
+        {
+          "accepted": true,
+          "contract": [
+            "درس فرز بلاغات",
+            "سياق خدمة تجريبي",
+            "صواب القرار لكل فئة",
+            "إصدار 1"
+          ],
+          "expires": 3,
+          "known": 1,
+          "receiver": "معهد",
+          "record": "درس دورة سابقة / معهد",
+          "reviewer": "مراجع مستقل عن الطرفين",
+          "source": "فريق سابق"
+        },
+        {
+          "accepted": false,
+          "contract": [
+            "درس فرز بلاغات",
+            "سياق خدمة تجريبي",
+            "صواب القرار لكل فئة",
+            "إصدار 1"
+          ],
+          "expires": 3,
+          "known": 1,
+          "receiver": "بلدية",
+          "record": "درس دورة سابقة / بلدية",
+          "reviewer": "مراجع مستقل عن الطرفين",
+          "source": "فريق سابق"
+        }
+      ],
+      "record": "شاهد اصطناعي درس دورة سابقة",
+      "state": "observed"
+    }
+  ],
+  "budget": 5,
+  "calendar": {
+    "بلدية": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "جامعة": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "معهد": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "horizon": 4,
+  "mode": "synthetic",
+  "reservations": [],
+  "safeguards": {
+    "appeal": true,
+    "independent_review": true,
+    "mandate": true,
+    "protected_service": true
+  }
+}
+
